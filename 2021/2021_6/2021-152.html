@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="../../style.css">
+
+    <script>
+    window.MathJax = {
+        chtml: {
+        scale: 1.0 /* 全体の数式を1.1倍（110%）にする */
+        }
+    };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <title>2021-152</title>
+
+</head>
+
+<body>
+  <div id="tabs">
+    <ul id="tabss">
+      <li><a href="#tab1">問題</a></li>
+      <li><a href="#tab2">解答</a></li>
+    </ul>
+
+    <div id="tab1">
+        <p>2021年</p>
+        <p><span class="bold">問題152</span>&emsp;床以外の清掃作業に関する次の記述のうち，<span class="bold">最も不適当な</span>ものはどれか．</span></p>
+        <p><span class="bold">（1）</span>トイレは，清掃作業により全面的に使用禁止とならないよう，工程を工夫する必要がある．
+        <p><span class="bold">（2）</span>湯沸室に使用する資機材は，湯沸室専用として他の場所と区別する配慮が必要である．
+        <p><span class="bold">（3）</span>玄関ホールの清掃品質は，視線の方向や高さを変えて確認する．
+        <p><span class="bold">（4）</span>階段の壁面は，廊下の壁面と比較して，ほこりの付着度合が低い．
+        <p><span class="bold">（5）</span>玄関ホールは，季節や天候の影響を受けるため，清掃の品質が変動しやすい．
+   </div>
+
+    <div id="tab2">
+        <p>2021年</p>
+        <p class="bold">問題152&emsp;正解（4）&emsp;頻出度AAA</span></p>
+        <p>階段は建築物内のほこりが集中するところであり，階段の壁面は他の場所より付着度合が高い．
+        <p><span class="bold">-(1) </span>トイレは，多くは差し迫った事情で使用されるので，全面的に使用禁止をするといった措置をとらないように清掃工程を工夫する．
+        <p><span class="bold">-(2) </span>清掃における衛生管理の基本は，ゾーニング管理である．一般の建築物では，一般区域（事務室等）と汚染区域（トイレ，廃棄物処理室等）の2つに分けられ，それぞれ専用の清掃用具を使用して作業を行う．湯沸室も衛生的には一つのゾーンとして扱う．
+    
+        <p>&emsp;</p>
+        <p>&emsp;</p>
+    </div>
+
+    <div id="buttons">
+      <button type="button" class="btn-outline" onclick="location.href='2021-153.html'">次問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='2021-151.html'">前問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='../../index.html'">ホームへ</button>
+      <a href="../../sakuin.html" target="_blank">
+      <button type="button" class="btn-outline">索　引</button>
+      </a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script>
+    $(function() {
+      // 1. タブを初期化
+      $("#tabs").tabs();
+
+      // 2. URLにテキストフラグメントが含まれている場合，タブ2を強制的に開く
+      if (window.location.hash.indexOf('tab2') !== -1) {
+        // タブ2（0から数えて2番目なので「1」を指定）を選択状態にする
+        $("#tabs").tabs("option", "active", 1);
+      }
+    });
+  </script>
+
+</body>
+</html>
