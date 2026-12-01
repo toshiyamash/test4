@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="../../style.css">
+
+    <script>
+    window.MathJax = {
+        chtml: {
+        scale: 1.2 /* 全体の数式を1.1倍（110%）にする */
+        }
+    };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <title>2021-180</title>
+
+</head>
+
+<body>
+  <div id="tabs">
+    <ul id="tabss">
+      <li><a href="#tab1">問題</a></li>
+      <li><a href="#tab2">解答</a></li>
+    </ul>
+
+    <div id="tab1">
+        <p>2021年</p>
+        <p><span class="bold">問題180</span>&emsp;衛生害虫の防除等に関する次の記述のうち，<span class="bold">最も不適当な</span>ものはどれか．</span></p>
+        <p>（1）作用機構の異なる殺虫剤のローテーション処理を行うことによって，殺虫剤抵抗性の発達を抑えることができる．
+        <p>（2）ニューサンスコントロールとは，感染症を媒介する衛生動物の防除を指す．
+        <p>（3）吸血昆虫の中には，幼虫，成虫，雌，雄ともに吸血する種類がある．
+        <p>（4）昆虫等に対する不快感は，主観的なものである．
+        <p>（5）昆虫成長制御剤（IGR）で処理しても，成虫密度が速やかに低下することはない．
+    </div>
+
+    <div id="tab2">
+        <p>2021年</p>
+        <p class="bold">問題180&emsp;正解（2）&emsp;頻出度AAA</span></p>
+        <p>ニューサンスコントロールは，不快感を与える不快動物（ニューサンス nuisance：迷惑なもの）の防除をいう．感染症を媒介する媒介動物(vector：運ぶ者)の防除は，ベクターコントロールという．
+        <p>ニューサンスの中には，感染性はないがアレルギー性疾患や皮膚炎を引き起こす有害動物が含まれる．
+        <p>ベクターコントロール，ニューサンスコントロールを合わせて，ペストコントロールといい，ねずみ・昆虫防除業者をペストコントロールオペレーター（PCO）という．</p>
+        <p><span class="bold">-(1) </span>殺虫剤のローテーション処理
+        <p>抵抗性の発達を防止するには作用の異なる殺虫剤を計画的に交替（ローテーション）して使用することが効果的である．（例：有機リン剤⇔ピレスロイド⇔カーバメイト剤）．
+        <p><span class="bold">-(3) </span>幼生，成虫，雌，雄ともに吸血する例としてはトコジラミが挙げられる．
+        因みに，蚊は，雌の蚊で，それも交尾した蚊のみが吸血する．ノミは成虫のみが雌雄とも吸血するが幼生は吸血しない．ノミの幼虫は宿主のねぐらのダンボールやぼろ布，周辺の砂地でゴミの中などに含まれている有機物を食べて成長する．
+        <p><span class="bold">-(4) </span>昆虫等に対する不快感は個人的に異なるが，不快感が深刻であれば健康に影響する可能性もある．
+        <p><span class="bold">-(5) </span>昆虫成長制御剤の幼虫に対しての効果は，最終的に死に至らせるが速効的ではない．また，成虫に対しては致死的効力を持たない．
+    
+        <p>&emsp;</p>
+        <p>&emsp;</p>
+    </div>
+
+    <div id="buttons">
+      <!-- <button type="button" class="btn-outline" onclick="location.href='2021-180.html'">次問へ</button> -->
+      <button type="button" class="btn-outline" onclick="location.href='2021-179.html'">前問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='../../index.html'">ホームへ</button>
+      <a href="../../sakuin.html" target="_blank">
+      <button type="button" class="btn-outline">索　引</button>
+      </a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script>
+    $(function() {
+      // 1. タブを初期化
+      $("#tabs").tabs();
+
+      // 2. URLにテキストフラグメントが含まれている場合，タブ2を強制的に開く
+      if (window.location.hash.indexOf('tab2') !== -1) {
+        // タブ2（0から数えて2番目なので「1」を指定）を選択状態にする
+        $("#tabs").tabs("option", "active", 1);
+      }
+    });
+  </script>
+
+</body>
+</html>
