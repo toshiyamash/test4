@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="../../style.css">
+
+    <script>
+    window.MathJax = {
+        chtml: {
+        scale: 1.0 /* 全体の数式を1.1倍（110%）にする */
+        }
+    };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <title>2020-10</title>
+
+</head>
+
+<body>
+  <div id="tabs">
+    <ul id="tabss">
+      <li><a href="#tab1">問題</a></li>
+      <li><a href="#tab2">解答</a></li>
+    </ul>
+
+    <div id="tab1">
+        <p>2020年</p>
+        <p><span class="bold">問題10</span>&emsp;建築物衛生法に基づく建築物清掃業の登録に必要な人的要件となる従事者の研修に関する次の記述のうち，<span class="bold">最も不適当な</span>ものはどれか．</span></p>
+        <p><span class="bold">（1）</span>アルバイトも研修の受講が必要である．
+        <p><span class="bold">（2）</span>従事者全員が，原則として1年に1回以上研修を受講する体制が必要である．
+        <p><span class="bold">（3）</span>カリキュラムの参考例が，厚生労働省の通知で示されている．
+        <p><span class="bold">（4）</span>研修の実施主体について定められている．
+        <p><span class="bold">（5）</span>従事者全員の研修は一度に実施しなければならない．
+    </div>
+
+    <div id="tab2">
+        <p>2020年</p>
+        <p class="bold">問題10&emsp;正解（5）&emsp;頻出度A</span></p>
+        <p><span class="bold">-(3) </span>にある<a href="https://www.mhlw.go.jp/bunya/kenkou/seikatsu-eisei11/dl/kenshu.pdf" target="_blank" rel="noopener noreferrer">厚生労働省の通知</a>に，「作業に従事する者全員を一度に研修することが事実上困難を伴う場合は，これを何回かに分けて行うことも可能である．」と断り書きがある．
+        <p><span class="bold">-(1) </span>アルバイトの件，厚生労働省のサイト <a href="https://www.mhlw.go.jp/bunya/kenkou/seikatsu-eisei11/03.html#:~:text=※４：登録事業に従事する者として、パート、アルバイト" target="_blank" rel="noopener noreferrer">建築物における衛生的環境の確保に関する事業の登録について</a>参照．
+        <p><span class="bold">-(4) </span>登録業の監督者等講習会及び従事者研修会は，厚生労働大臣の登録を受けた機関が実施している．例えば，清掃従事者研修会の実施者は<a href="https://www.j-bma.or.jp/qualification-training/leaders-and-workers" target="_blank" rel="noopener noreferrer">(公社)全国ビルメンテナンス協会</a>．
+
+        <p>&emsp;</p>
+        <p>&emsp;</p>
+    </div>
+
+    <div id="buttons">
+      <button type="button" class="btn-outline" onclick="location.href='2020-11.html'">次問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='2020-9.html'">前問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='../../index.html'">ホームへ</button>
+      <a href="../../sakuin.html" target="_blank">
+      <button type="button" class="btn-outline">索　引</button>
+      </a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script>
+    $(function() {
+      // 1. タブを初期化
+      $("#tabs").tabs();
+
+      // 2. URLにテキストフラグメントが含まれている場合，タブ2を強制的に開く
+      if (window.location.hash.indexOf('tab2') !== -1) {
+        // タブ2（0から数えて2番目なので「1」を指定）を選択状態にする
+        $("#tabs").tabs("option", "active", 1);
+      }
+    });
+  </script>
+
+</body>
+</html>

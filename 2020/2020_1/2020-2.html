@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="../../style.css">
+
+    <script>
+    window.MathJax = {
+        chtml: {
+        scale: 1.2 /* 全体の数式を1.1倍（110%）にする */
+        }
+    };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <title>2020-2</title>
+
+</head>
+
+<body>
+  <div id="tabs">
+    <ul id="tabss">
+      <li><a href="#tab1">問題</a></li>
+      <li><a href="#tab2">解答</a></li>
+    </ul>
+
+    <div id="tab1">
+      <p>2020年</p>
+      <p><span class="bold">問題2</span>&emsp;現在の衛生行政組織に関する次の記述のうち，<span class="bold">最も適当な</span>ものはどれか．</span></p>
+      <p><span class="bold">（1）</span>地方において建築基準法を執行する行政機関である特定行政庁は，都道府県と建築主事を置く市町村及び特別区である．
+      <p><span class="bold">（2）</span>学校保健行政の地方行政事務は，私立の学校を含め都道府県及び市町村の教育委員会が責任を負っている．
+      <p><span class="bold">（3）</span>労働衛生行政は，中央は厚生労働省，地方は都道府県が分担して行っている．
+      <p><span class="bold">（4）</span>下水道行政は国土交通省の所管であるが，終末処理場の維持管理は厚生労働省が所管している．
+      <p><span class="bold">（5）</span>保健所の数を設置自治体別にみると，地域保健法施行令により保健所を設置する，いわゆる政令市の設置する保健所が最も多い．
+    </div>
+
+    <div id="tab2">
+      <p>2020年</p>
+      <p class="bold">問題2&emsp;正解（1）&emsp;頻出度AAA</span></p>
+      <p>特定行政庁とは，建築主事を置く市町村の区域については当該市町村の長をいい，その他の市町村の区域については都道府県知事をいう（建築基準法第2条）．
+      <p>特定行政庁は，建築の確認申請，違反建築物に対する是正命令等の建築行政全般を司る行政機関である．建築主事を置く地方自治体の役所の建築課，建築指導課などが事務を担っている．
+      <p><span class="bold">-(2) </span>教育委員会が責任を負うのは，それぞれの地方自治体が設置した公立学校についてである（私立学校の行政事務を管轄するのは都道府県知事）．
+      <p><span class="bold">-(3) </span>労働衛生行政は，中央・地方を通じて一元的に，国の行政機関が直接行政を行っている．地方には都道府県労働局および第一線の機関として労働基準監督署が設けられているが，これらは地方自治体の機関ではなく国の機関であり，労働基準監督官，労働衛生専門官が置かれ労働   衛生に関する監督，指導ならびに援助を行っている．
+      <p><span class="bold">-(4) </span>下水道（法）は基本的に国土交通省の所管であるが，終末処理場の維持管理は国交省と環境省の共同所管である．ちなみに水道法は厚生労働省の所管である．
+      <p><span class="bold">-(5) </span>都道府県立の保健所が最も多い．都道府県立の保健所が約350ヵ所，政令市立約90ヵ所，特別区立は東京都の23ヵ所である．
+  
+      <p>&emsp;</p>
+      <p>&emsp;</p>
+    </div>
+
+    <div id="buttons">
+      <button type="button" class="btn-outline" onclick="location.href='2020-3.html'">次問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='2020-1.html'">前問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='../../index.html'">ホームへ</button>
+      <a href="../../sakuin.html" target="_blank">
+      <button type="button" class="btn-outline">索　引</button>
+      </a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script>
+    $(function() {
+      // 1. タブを初期化
+      $("#tabs").tabs();
+
+      // 2. URLにテキストフラグメントが含まれている場合，タブ2を強制的に開く
+      if (window.location.hash.indexOf('tab2') !== -1) {
+        // タブ2（0から数えて2番目なので「1」を指定）を選択状態にする
+        $("#tabs").tabs("option", "active", 1);
+      }
+    });
+  </script>
+
+</body>
+</html>

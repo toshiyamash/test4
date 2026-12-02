@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="../../style.css">
+
+    <script>
+    window.MathJax = {
+        chtml: {
+        scale: 1.0 /* 全体の数式を1.1倍（110%）にする */
+        }
+    };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <title>2020-15</title>
+
+</head>
+
+<body>
+  <div id="tabs">
+    <ul id="tabss">
+      <li><a href="#tab1">問題</a></li>
+      <li><a href="#tab2">解答</a></li>
+    </ul>
+
+    <div id="tab1">
+        <p>2020年</p>
+        <p><span class="bold">問題15</span>&emsp;旅館業法施行令に定める旅館・ホテル営業の施設の基準について，<span class="bold">誤っている</span>ものは次のうちどれか．</span></p>
+        <p><span class="bold">（1）</span>宿泊しようとする者との面接に適する玄関帳場等を有すること．
+        <p><span class="bold">（2）</span>適当な換気，採光，照明，防湿及び排水の設備を有すること．
+        <p><span class="bold">（3）</span>客室の数は5室以上であること．
+        <p><span class="bold">（4）</span>客室の床面積は，寝台を置く客室においては9平方メートル以上であること．
+        <p><span class="bold">（5）</span>善良の風俗が害されるような文書，図面その他の物件を旅館業の施設に掲示し，又は備え付けないこと．
+    </div>
+
+    <div id="tab2">
+        <p>2020年</p>
+        <p class="bold">問題15&emsp;正解（4）&emsp;頻出度A</span></p>
+        <p>旅館・ホテル営業の施設の基準に客室数はない（1室から可）．
+        <p><span class="bold">-(4) </span>寝台を置かない場合（布団だけによる場合）は7m<sup>2</sup>以上．
+
+        <p>&emsp;</p>
+        <p>&emsp;</p>
+    </div>
+
+    <div id="buttons">
+      <button type="button" class="btn-outline" onclick="location.href='2020-16.html'">次問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='2020-14.html'">前問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='../../index.html'">ホームへ</button>
+      <a href="../../sakuin.html" target="_blank">
+      <button type="button" class="btn-outline">索　引</button>
+      </a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script>
+    $(function() {
+      // 1. タブを初期化
+      $("#tabs").tabs();
+
+      // 2. URLにテキストフラグメントが含まれている場合，タブ2を強制的に開く
+      if (window.location.hash.indexOf('tab2') !== -1) {
+        // タブ2（0から数えて2番目なので「1」を指定）を選択状態にする
+        $("#tabs").tabs("option", "active", 1);
+      }
+    });
+  </script>
+
+</body>
+</html>

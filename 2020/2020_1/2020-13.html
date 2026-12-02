@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="../../style.css">
+
+    <script>
+    window.MathJax = {
+        chtml: {
+        scale: 1.0 /* 全体の数式を1.1倍（110%）にする */
+        }
+    };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <title>2020-13</title>
+
+</head>
+
+<body>
+  <div id="tabs">
+    <ul id="tabss">
+      <li><a href="#tab1">問題</a></li>
+      <li><a href="#tab2">解答</a></li>
+    </ul>
+
+    <div id="tab1">
+        <p>2020年</p>
+        <p><span class="bold">問題13</span>&emsp;地域保健法に基づく保健所の事業として，<span class="bold">最も適当な</span>ものは次のうちどれか．</span></p>
+        <p><span class="bold">（1）</span>社会福祉に関する思想の普及及び向上に関する事項
+        <p><span class="bold">（2）</span>精神保健に関する事項
+        <p><span class="bold">（3）</span>介護認定に関する事項
+        <p><span class="bold">（4）</span>水道，下水道，廃棄物の処理，清掃その他の環境の保全に関する事項
+        <p><span class="bold">（5）</span>児童虐待の防止に関する事項
+    </div>
+
+    <div id="tab2">
+        <p>2020年</p>
+        <p class="bold">問題13&emsp;正解（2）&emsp;頻出度AAA</span></p>
+        <p><span class="bold">-(2) </span>の「精神保健に関する事項」が正しい．
+        <p>地域保健法に基づく保健所の業務は次のとおり．</p>
+        <p>第六条&emsp;保健所は、次に掲げる事項につき、企画、調整、指導及びこれらに必要な事業を行う。
+        <p>一&emsp;地域保健に関する思想の普及及び向上に関する事項
+        <br>二&emsp;人口動態統計その他地域保健に係る統計に関する事項
+        <br>三&emsp;栄養の改善及び食品衛生に関する事項
+        <br>四&emsp;住宅、水道、下水道、廃棄物の処理、清掃その他の環境の衛生に関する事項
+        <br>五&emsp;医事及び薬事に関する事項
+        <br>六&emsp;保健師に関する事項
+        <br>七&emsp;公共医療事業の向上及び増進に関する事項
+        <br>八&emsp;母性及び乳幼児並びに老人の保健に関する事項
+        <br>九&emsp;歯科保健に関する事項
+        <br>十&emsp;精神保健に関する事項
+        <br>十一&emsp;治療方法が確立していない疾病その他の特殊の疾病により長期に療養を必要とする者の保健に関する事項
+        <br>十二&emsp;感染症その他の疾病の予防に関する事項
+        <br>十三&emsp;衛生上の試験及び検査に関する事項
+        <br>十四&emsp;その他地域住民の健康の保持及び増進に関する事項        <p><span class="bold">-(3) </span>の「介護認定」の他に「国民健康保険」が，保健所の業務でないものとしてよく出題される．介護認定は，市町村に設置される介護認定審査会，国民健康保険は市町村役場の業務．
+        <p>さらに「保健所の業務でないもの」としてよく出題されるのが，「労働衛生に関する業務」など労働と付く事項．「労働」と付くと，自治体の機関である保健所の出る幕はなくなり，国の機関である労働基準監督署や都道府県労働局の管轄となる（労働衛生行政は中央・地方を通じて一元的に国の機関が直接行政を行っている）．
+        <p><span class="bold">-(4) </span>がきわどい．
+        <p><span class="bold">-(5) </span>市町村、都道府県の設置する社会福祉事務所・児童相談所の職務．
+
+        <p>&emsp;</p>
+        <p>&emsp;</p>
+    </div>
+
+    <div id="buttons">
+      <button type="button" class="btn-outline" onclick="location.href='2020-14.html'">次問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='2020-12.html'">前問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='../../index.html'">ホームへ</button>
+      <a href="../../sakuin.html" target="_blank">
+      <button type="button" class="btn-outline">索　引</button>
+      </a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script>
+    $(function() {
+      // 1. タブを初期化
+      $("#tabs").tabs();
+
+      // 2. URLにテキストフラグメントが含まれている場合，タブ2を強制的に開く
+      if (window.location.hash.indexOf('tab2') !== -1) {
+        // タブ2（0から数えて2番目なので「1」を指定）を選択状態にする
+        $("#tabs").tabs("option", "active", 1);
+      }
+    });
+  </script>
+
+</body>
+</html>
