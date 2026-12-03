@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="../../style.css">
+
+    <script>
+    window.MathJax = {
+        chtml: {
+        scale: 1.0 /* 全体の数式を1.1倍（110%）にする */
+        }
+    };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <title>2020-17</title>
+
+</head>
+
+<body>
+  <div id="tabs">
+    <ul id="tabss">
+      <li><a href="#tab1">問題</a></li>
+      <li><a href="#tab2">解答</a></li>
+    </ul>
+
+    <div id="tab1">
+      <p>2020年</p>
+      <p><span class="bold">問題17</span>&emsp;悪臭防止法に規定する特定悪臭物質に<span class="bold">該当しない</span>ものは，次のうちどれか．</span></p>
+      <p><span class="bold">（1）</span>アンモニア
+      <p><span class="bold">（2）</span>ホルムアルデヒド
+      <p><span class="bold">（3）</span>硫化水素
+      <p><span class="bold">（4）</span>トルエン
+      <p><span class="bold">（5）</span>メチルメルカプタン
+    </div>
+
+    <div id="tab2">
+      <p>2020年</p>
+      <p class="bold">問題17&emsp;正解（2）&emsp;頻出度AAA</span></p>
+      <p>悪臭防止法の特定悪臭物質は，現在アンモニア等22物質が<a href="https://laws.e-gov.go.jp/law/347CO0000000207#:~:text=（特定悪臭物質）" target="_blank" rel="noopener noreferrer">悪臭防止法施行令</a>で定められているが，ホルムアルデヒドは含まれない．
+      <p>臭気は普通我慢の対象であるが，ホルムアルデヒドは，臭気よりも毒性が問題で，ホルムアルデヒドの刺激臭が臭うような状態は我慢している場合ではない．ヒトの健康にとって危険な状態である．
+      <p>過去には，特定悪臭物質でないものとしてメタン（無臭）がよく出題された．
+
+      <p>&emsp;</p>
+      <p>&emsp;</p>
+    </div>
+
+    <div id="buttons">
+      <button type="button" class="btn-outline" onclick="location.href='2020-18.html'">次問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='2020-16.html'">前問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='../../index.html'">ホームへ</button>
+      <a href="../../sakuin.html" target="_blank">
+      <button type="button" class="btn-outline">索　引</button>
+      </a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script>
+    $(function() {
+      // 1. タブを初期化
+      $("#tabs").tabs();
+
+      // 2. URLにテキストフラグメントが含まれている場合，タブ2を強制的に開く
+      if (window.location.hash.indexOf('tab2') !== -1) {
+        // タブ2（0から数えて2番目なので「1」を指定）を選択状態にする
+        $("#tabs").tabs("option", "active", 1);
+      }
+    });
+  </script>
+
+</body>
+</html>
