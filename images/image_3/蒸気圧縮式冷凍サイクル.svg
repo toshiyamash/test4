@@ -24,15 +24,15 @@
      inkscape:pagecheckerboard="0"
      inkscape:document-units="mm"
      showgrid="true"
-     inkscape:zoom="1.4275405"
-     inkscape:cx="145.70514"
-     inkscape:cy="125.39048"
+     inkscape:zoom="0.71377025"
+     inkscape:cx="18.213144"
+     inkscape:cy="352.35428"
      inkscape:window-width="1920"
-     inkscape:window-height="973"
+     inkscape:window-height="972"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer4"
+     inkscape:current-layer="layer2"
      inkscape:snap-global="false"
      inkscape:snap-grids="false"
      inkscape:snap-to-guides="false"
@@ -54,11 +54,35 @@
   <defs
      id="defs2">
     <linearGradient
+       id="linearGradient11"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#474747;stop-opacity:0.83422434;"
+         offset="0.27895847"
+         id="stop11" />
+      <stop
+         style="stop-color:#989898;stop-opacity:0;"
+         offset="1"
+         id="stop12" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient2"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#9a9a9a;stop-opacity:0.61176471;"
+         offset="0"
+         id="stop2" />
+      <stop
+         style="stop-color:#9a9a9a;stop-opacity:0;"
+         offset="1"
+         id="stop3" />
+    </linearGradient>
+    <linearGradient
        inkscape:collect="always"
        id="linearGradient1017">
       <stop
-         style="stop-color:#999999;stop-opacity:1;"
-         offset="0"
+         style="stop-color:#787878;stop-opacity:1;"
+         offset="0.38770998"
          id="stop1013" />
       <stop
          style="stop-color:#999999;stop-opacity:0;"
@@ -82,6 +106,36 @@
        y2="90.43895"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.3791539,0,0,1.3791539,-59.998899,-32.281694)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient2"
+       id="linearGradient9"
+       gradientUnits="userSpaceOnUse"
+       x1="112.72952"
+       y1="141.85608"
+       x2="121.24813"
+       y2="141.85608"
+       gradientTransform="matrix(1.1308782,0,0,1.1308782,-32.110059,-6.4860969)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient2"
+       id="linearGradient10"
+       gradientUnits="userSpaceOnUse"
+       x1="112.72952"
+       y1="141.85608"
+       x2="121.24813"
+       y2="141.85608"
+       gradientTransform="matrix(1.1308782,0,0,1.1308782,-32.110059,-6.4860969)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient11"
+       id="linearGradient12"
+       x1="184.31218"
+       y1="28.56794"
+       x2="193.94829"
+       y2="28.56794"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-89.179809,107.57508)" />
   </defs>
   <g
      inkscape:label="Layer 1"
@@ -462,7 +516,7 @@
        sodipodi:nodetypes="ccc" />
     <path
        style="opacity:1;fill:none;stroke:#000000;stroke-width:0.413746;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none"
-       d="m 66.034548,134.03234 c -0.03962,1.04778 0.457212,1.29581 1.231336,1.29065 h 28.231054"
+       d="m 66.034548,134.03234 c -0.03962,1.04778 0.457212,1.29581 1.231336,1.29065 h 27.86037"
        id="path4648"
        sodipodi:nodetypes="ccc" />
     <path
@@ -472,7 +526,7 @@
        sodipodi:nodetypes="ccc" />
     <path
        style="opacity:1;fill:none;stroke:#000000;stroke-width:0.413746;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none"
-       d="m 135.72774,134.03234 c 0.1753,1.0057 -0.34138,1.31943 -1.11618,1.37504 h -30.0137"
+       d="m 135.72774,134.03234 c 0.1753,1.0057 -0.34138,1.31943 -1.11618,1.37504 h -29.78202"
        id="path4652"
        sodipodi:nodetypes="ccc" />
     <path
@@ -515,25 +569,31 @@
        style="opacity:1;fill:url(#linearGradient1021);fill-opacity:1;stroke:#000000;stroke-width:0.413746;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none"
        d="m 95.96523,85.348273 h 7.35806 c 1.15379,0.12018 1.32129,0.795948 1.35309,1.403535 V 99.54681 H 94.521738 V 86.825692 c -0.01103,-0.67103 0.304931,-1.363699 1.443492,-1.477419 z"
        sodipodi:nodetypes="ccccccc" />
+    <circle
+       style="fill:url(#linearGradient12);stroke:#000000;stroke-width:0.413746;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path1039"
+       cx="99.950432"
+       cy="136.14302"
+       r="4.6111846" />
     <g
-       id="g1285"
-       transform="matrix(1.1308782,0,0,1.1308782,-32.295401,-24.093595)"
-       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.365863;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">
-      <circle
-         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.365863;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-         id="path1039"
-         cx="183.03099"
-         cy="17.583805"
-         r="4.0775256"
-         transform="rotate(45)" />
+       id="g15"
+       transform="translate(-0.27801313,-17.607498)">
       <path
-         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.365863;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-         d="m 119.87207,138.97283 -5.76649,5.76649"
+         style="fill:url(#linearGradient9);fill-opacity:0.611765;stroke:#000000;stroke-width:0.4;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         d="m 103.45065,150.67525 -6.521196,6.52119"
          id="path1198" />
       <path
-         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.365863;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-         d="m 114.10558,138.97284 5.76649,5.76649"
+         style="fill:url(#linearGradient10);fill-opacity:0.611765;stroke:#000000;stroke-width:0.4;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         d="m 96.929454,150.67526 6.521196,6.5212"
          id="path1200" />
+      <path
+         style="fill:#989898;fill-opacity:0.52549;stroke:#000000;stroke-width:0.4;stroke-dasharray:none"
+         d="m 97.014314,150.72787 v 6.42177"
+         id="path13" />
+      <path
+         style="fill:#989898;fill-opacity:0.52549;stroke:#000000;stroke-width:0.4;stroke-dasharray:none"
+         d="m 103.37056,150.72787 v 6.42177"
+         id="path14" />
     </g>
   </g>
   <g
