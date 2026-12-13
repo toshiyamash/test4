@@ -2,13 +2,13 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="161.43503mm"
-   height="90.492188mm"
-   viewBox="0 0 161.43503 90.492188"
+   width="129.21742mm"
+   height="109.99744mm"
+   viewBox="0 0 129.21742 109.99744"
    version="1.1"
    id="svg1"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
-   sodipodi:docname="東京の方位別日積算日射量.svg"
+   sodipodi:docname="東京の方位別日積算日射量（模範専用）.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -25,10 +25,10 @@
      inkscape:document-units="mm"
      showgrid="false"
      inkscape:zoom="0.96756968"
-     inkscape:cx="421.67506"
-     inkscape:cy="200.50235"
+     inkscape:cx="224.27325"
+     inkscape:cy="308.50491"
      inkscape:window-width="1920"
-     inkscape:window-height="973"
+     inkscape:window-height="972"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
@@ -39,416 +39,481 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(-35.565705,-102.09375)">
+     transform="translate(-59.902884,-7.13614)">
     <rect
-       style="display:inline;fill:#dceaff;fill-opacity:1;stroke:none;stroke-width:1.72725;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       id="rect4"
+       style="display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.72725;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect4-5"
        width="17.98469"
        height="2.9658961"
-       x="202.44965"
-       y="80.191681"
+       x="157.64392"
+       y="-6.5666661"
        transform="rotate(25.515903)" />
     <rect
-       style="display:inline;fill:#dcebff;fill-opacity:1;stroke:none;stroke-width:0.670088;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       id="rect3"
+       style="display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.670088;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect3-3"
        width="2.2717507"
        height="3.5338337"
-       x="160.06929"
-       y="160.77594" />
+       x="157.00581"
+       y="63.178905" />
     <rect
-       style="display:inline;fill:#dcebff;fill-opacity:1;stroke:none;stroke-width:0.670088;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       id="rect2"
+       style="display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.670088;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect2-5"
        width="2.2717507"
        height="3.5338337"
-       x="152.75136"
-       y="158.05402" />
+       x="149.68788"
+       y="60.456982" />
     <rect
-       style="display:inline;fill:#dcebff;fill-opacity:1;stroke:none;stroke-width:0.670088;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       id="rect1"
+       style="display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.670088;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect1-6"
        width="2.2717507"
        height="3.5338337"
-       x="133.19286"
-       y="150.00446" />
+       x="130.12938"
+       y="52.407421" />
     <path
-       id="path11806"
+       id="path11806-2"
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.580778;stroke-linejoin:round"
-       d="m 148.89877,164.72709 c -5.12675,7.21996 -13.55569,11.93088 -23.0849,11.93088 -15.62601,0 -28.29339,-12.66738 -28.29339,-28.29339 0,-15.62601 12.66738,-28.29339 28.29339,-28.29339 15.62601,0 28.29339,12.66738 28.29339,28.29339 0,4.37796 -0.99435,8.52369 -2.7695,12.22365"
+       d="m 145.8353,67.13006 c -5.12675,7.21996 -13.55569,11.93088 -23.0849,11.93088 -15.62601,0 -28.29339,-12.66738 -28.29339,-28.29339 0,-15.62601 12.66738,-28.29339 28.29339,-28.29339 15.62601,0 28.29339,12.66738 28.29339,28.29339 0,4.37796 -0.99435,8.52369 -2.7695,12.22365"
        sodipodi:nodetypes="cssssc" />
     <circle
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.480279;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       id="circle11808"
-       cx="125.81386"
-       cy="148.36456"
+       id="circle11808-9"
+       cx="122.75039"
+       cy="50.767529"
        r="21.275969" />
     <path
-       id="path11810"
+       id="path11810-1"
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.505376;stroke-linejoin:round"
-       d="m 155.67957,167.58194 c -6.28609,9.77193 -17.25692,16.24442 -29.7395,16.24442 -19.51534,0 -35.33565,-15.82031 -35.33567,-35.33565 0,-19.51535 15.82031,-35.33566 35.33567,-35.33566 19.51533,0 35.33566,15.82031 35.33564,35.33566 0,5.40987 -1.21573,10.5358 -3.38889,15.11947"
+       d="m 152.6161,69.98491 c -6.28609,9.77193 -17.25692,16.24442 -29.7395,16.24442 -19.51534,0 -35.33565,-15.82031 -35.33567,-35.33565 0,-19.51535 15.82031,-35.33566 35.33567,-35.33566 19.51533,0 35.33566,15.82031 35.33564,35.33566 0,5.40987 -1.21573,10.5358 -3.38889,15.11947"
        sodipodi:nodetypes="cssssc" />
     <circle
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.511263;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       id="circle11812"
-       cx="125.94005"
-       cy="148.49066"
+       id="circle11812-2"
+       cx="122.87658"
+       cy="50.893627"
        r="14.0666" />
     <circle
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.499999;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       id="circle11814"
-       cx="125.94005"
-       cy="148.49066"
+       id="circle11814-7"
+       cx="122.87658"
+       cy="50.893627"
        r="6.8783555" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 125.94007,113.15505 v 35.33566"
-       id="path11816" />
+       d="M 122.8766,15.55802 V 50.89368"
+       id="path11816-0" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.499999;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 90.60441,148.49071 h 35.33566 v 35.33566"
-       id="path11818" />
+       d="M 87.54094,50.89368 H 122.8766 V 86.22934"
+       id="path11818-9" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.499999;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 161.27572,148.49071 -35.46185,-0.12613 -13.67255,-32.40391"
-       id="path11820" />
+       d="M 158.21225,50.89368 122.7504,50.76755 109.07785,18.36364"
+       id="path11820-3" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.499999;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 100.76152,123.69859 25.17855,24.66644 -32.83029,-12.94264"
-       id="path11822" />
+       d="M 97.69805,26.10156 122.8766,50.768 90.04631,37.82536"
+       id="path11822-6" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.499999;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       d="M 125.94007,148.49071 93.33594,162.11347"
-       id="path11824" />
+       d="M 122.8766,50.89368 90.27247,64.51644"
+       id="path11824-0" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.499999;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 101.21224,173.73241 24.57668,-25.42696 -13.17689,32.91096"
-       id="path11826" />
+       d="M 98.14877,76.13538 122.72545,50.70842 109.54856,83.61938"
+       id="path11826-6" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.499999;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 139.76794,181.00837 -13.82787,-32.51766 25.3027,24.6654"
-       id="path11828" />
+       d="M 136.70447,83.41134 122.8766,50.89368 148.1793,75.55908"
+       id="path11828-2" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.499999;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 158.69172,161.75485 -3.46945,-1.4051 m -2.85672,-1.15694 -3.20394,-1.29757 m -3.14973,-1.27562 -3.83389,-1.55269 m -2.87866,-1.16583 -3.81194,-1.5438 m -2.35714,-0.95463 -7.19018,-2.91196 32.5702,-13.70366"
-       id="path11830"
+       d="m 155.62825,64.15782 -3.46945,-1.4051 m -2.85672,-1.15694 -3.20394,-1.29757 m -3.14973,-1.27562 -3.83389,-1.55269 m -2.87866,-1.16583 -3.81194,-1.5438 m -2.35714,-0.95463 -7.19018,-2.91196 32.5702,-13.70366"
+       id="path11830-6"
        sodipodi:nodetypes="ccccccccccc" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.499999;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 150.66927,123.25036 -24.7292,25.24035 13.59518,-32.61563"
-       id="path11832" />
+       d="M 147.6058,25.65333 122.8766,50.89368 136.47178,18.27805"
+       id="path11832-1" />
     <text
        xml:space="preserve"
        style="font-size:4.9389px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';display:inline;stroke-width:0.264583"
-       x="124.36244"
-       y="112.07965"
-       id="text11916"><tspan
+       x="121.29897"
+       y="14.482617"
+       id="text11916-8"><tspan
          sodipodi:role="line"
-         id="tspan11914"
+         id="tspan11914-7"
          style="stroke-width:0.264583"
-         x="124.36244"
-         y="112.07965">N</tspan></text>
+         x="121.29897"
+         y="14.482617">N</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:4.9389px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';display:inline;stroke-width:0.264583"
-       x="85.111618"
-       y="150.57312"
-       id="text11920"><tspan
+       x="82.048149"
+       y="52.976086"
+       id="text11920-9"><tspan
          sodipodi:role="line"
-         id="tspan11918"
+         id="tspan11918-2"
          style="stroke-width:0.264583"
-         x="85.111618"
-         y="150.57312">W</tspan></text>
+         x="82.048149"
+         y="52.976086">W</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:4.9389px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';display:inline;stroke-width:0.264583"
-       x="163.36082"
-       y="149.6897"
-       id="text11924"><tspan
+       x="160.29735"
+       y="52.092663"
+       id="text11924-0"><tspan
          sodipodi:role="line"
-         id="tspan11922"
+         id="tspan11922-2"
          style="stroke-width:0.264583"
-         x="163.36082"
-         y="149.6897">E</tspan></text>
+         x="160.29735"
+         y="52.092663">E</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:4.9389px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';display:inline;stroke-width:0.264583"
-       x="124.40575"
-       y="188.39868"
-       id="text11928"><tspan
+       x="121.34228"
+       y="90.801651"
+       id="text11928-3"><tspan
          sodipodi:role="line"
-         id="tspan11926"
+         id="tspan11926-7"
          style="stroke-width:0.264583"
-         x="124.40575"
-         y="188.39868">s</tspan></text>
+         x="121.34228"
+         y="90.801651">s</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;display:inline;stroke-width:0.264583"
-       x="48.918228"
-       y="140.93542"
-       id="text12028"><tspan
+       x="118.55788"
+       y="99.412613"
+       id="text12028-5"><tspan
          sodipodi:role="line"
-         id="tspan12026"
+         id="tspan12026-9"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.264583"
-         x="48.918228"
-         y="140.93542">東京</tspan></text>
+         x="118.55788"
+         y="99.412613">東京</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;display:inline;stroke-width:0.264583"
-       x="35.455643"
-       y="149.755"
-       id="text12032"><tspan
+       x="105.0953"
+       y="108.23219"
+       id="text12032-2"><tspan
          sodipodi:role="line"
-         id="tspan12030"
+         id="tspan12030-2"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.264583"
-         x="35.455643"
-         y="149.755">緯度：</tspan></text>
+         x="105.0953"
+         y="108.23219">緯度：</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;display:inline;stroke-width:0.264583"
-       x="35.524551"
-       y="155.50238"
-       id="text12036"><tspan
+       x="105.16421"
+       y="113.97957"
+       id="text12036-8"><tspan
          sodipodi:role="line"
-         id="tspan12034"
+         id="tspan12034-9"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.264583"
-         x="35.524551"
-         y="155.50238">経度：139°44’ E</tspan></text>
+         x="105.16421"
+         y="113.97957">経度：139°44’ E</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;display:inline;stroke-width:0.264583"
-       x="49.268509"
-       y="149.60742"
-       id="text12040"><tspan
+       x="118.90816"
+       y="108.08461"
+       id="text12040-7"><tspan
          sodipodi:role="line"
-         id="tspan12038"
+         id="tspan12038-3"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.264583"
-         x="49.268509"
-         y="149.60742"> 35°39’ N</tspan></text>
+         x="118.90816"
+         y="108.08461"> 35°39’ N</tspan></text>
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 125.75076,147.7966 c 0,0 -5.70399,-1.87508 -9.71805,-0.75724 -9.97046,2.77658 -16.5333,33.06658 9.71805,37.48387"
-       id="path12076"
+       d="m 122.68729,50.19957 c 0,0 -5.70399,-1.87508 -9.71805,-0.75724 -9.97046,2.77658 -16.5333,33.06658 9.71805,37.48387"
+       id="path12076-6"
        sodipodi:nodetypes="csc" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 125.90852,144.86226 c 0,0 -1.44409,0.15543 -2.55572,-1.60917 -1.70196,-2.7017 -8.45623,-1.99286 -12.21067,0.15778 -3.70148,2.12032 -12.65956,14.72403 -0.4642,25.59319 7.83069,6.97914 15.17127,5.62229 15.17127,5.62229"
-       id="path12078"
+       d="m 122.84505,47.26523 c 0,0 -1.44409,0.15543 -2.55572,-1.60917 -1.70196,-2.7017 -8.45623,-1.99286 -12.21067,0.15778 -3.70148,2.12032 -12.65956,14.72403 -0.4642,25.59319 7.83069,6.97914 15.17127,5.62229 15.17127,5.62229"
+       id="path12078-1"
        sodipodi:nodetypes="csssc" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 125.94007,144.86226 c 0,0 -2.08245,-0.18931 -2.77659,-1.70381 -0.69415,-1.5145 -7.60405,-1.89312 -11.42186,1.07278 -3.81779,2.96588 -7.13078,10.50684 -5.23764,15.74448 1.87616,5.1907 8.26665,14.70327 19.30988,14.76637"
-       id="path12080"
+       d="m 122.8766,47.26523 c 0,0 -2.08245,-0.18931 -2.77659,-1.70381 -0.69415,-1.5145 -7.60405,-1.89312 -11.42186,1.07278 -3.81779,2.96588 -7.13078,10.50684 -5.23764,15.74448 1.87616,5.1907 8.26665,14.70327 19.30988,14.76637"
+       id="path12080-2"
        sodipodi:nodetypes="csssc" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 125.94007,139.27754 c 0,0 -1.4514,0.31552 -2.33486,-0.82036 -0.88347,-1.13586 -8.64527,-5.11143 -14.89259,0.18933 -6.24731,5.30075 -4.35419,17.54296 1.07277,20.13022 5.42696,2.58728 10.91702,1.83001 12.43152,0.82036 1.5145,-1.00967 2.52417,-1.38829 3.66004,-1.32519"
-       id="path12082" />
+       d="m 122.8766,41.68051 c 0,0 -1.4514,0.31552 -2.33486,-0.82036 -0.88347,-1.13586 -8.64527,-5.11143 -14.89259,0.18933 -6.24731,5.30075 -4.35419,17.54296 1.07277,20.13022 5.42696,2.58728 10.91702,1.83001 12.43152,0.82036 1.5145,-1.00967 2.52417,-1.38829 3.66004,-1.32519"
+       id="path12082-9" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 125.73701,147.7966 c 0,0 5.70398,-1.87508 9.71805,-0.75724 9.97044,2.77658 16.53329,33.06658 -9.71805,37.48387"
-       id="path12084"
+       d="m 122.67354,50.19957 c 0,0 5.70398,-1.87508 9.71805,-0.75724 9.97044,2.77658 16.53329,33.06658 -9.71805,37.48387"
+       id="path12084-3"
        sodipodi:nodetypes="csc" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 125.57925,144.86226 c 0,0 1.44409,0.15543 2.55572,-1.60917 1.70196,-2.7017 8.45623,-1.99286 12.21066,0.15778 3.70149,2.12032 12.65957,14.72403 0.46421,25.59319 -7.8307,6.97914 -15.17127,5.62229 -15.17127,5.62229"
-       id="path12086"
+       d="m 122.51578,47.26523 c 0,0 1.44409,0.15543 2.55572,-1.60917 1.70196,-2.7017 8.45623,-1.99286 12.21066,0.15778 3.70149,2.12032 12.65957,14.72403 0.46421,25.59319 -7.8307,6.97914 -15.17127,5.62229 -15.17127,5.62229"
+       id="path12086-1"
        sodipodi:nodetypes="csssc" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 125.5477,144.86226 c 0,0 2.08244,-0.18931 2.77659,-1.70381 0.69414,-1.5145 7.60405,-1.89312 11.42185,1.07278 3.8178,2.96588 7.13078,10.50684 5.23765,15.74448 -1.87617,5.1907 -8.26666,14.70327 -19.30989,14.76637"
-       id="path12088"
+       d="m 122.48423,47.26523 c 0,0 2.08244,-0.18931 2.77659,-1.70381 0.69414,-1.5145 7.60405,-1.89312 11.42185,1.07278 3.8178,2.96588 7.13078,10.50684 5.23765,15.74448 -1.87617,5.1907 -8.26666,14.70327 -19.30989,14.76637"
+       id="path12088-9"
        sodipodi:nodetypes="csssc" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 125.5477,139.27754 c 0,0 1.4514,0.31552 2.33486,-0.82036 0.88346,-1.13586 8.64527,-5.11143 14.89258,0.18933 6.24731,5.30075 4.35419,17.54296 -1.07277,20.13022 -5.42696,2.58728 -10.91702,1.83001 -12.43152,0.82036 -1.5145,-1.00967 -2.52417,-1.38829 -3.66004,-1.32519"
-       id="path12090" />
+       d="m 122.48423,41.68051 c 0,0 1.4514,0.31552 2.33486,-0.82036 0.88346,-1.13586 8.64527,-5.11143 14.89258,0.18933 6.24731,5.30075 4.35419,17.54296 -1.07277,20.13022 -5.42696,2.58728 -10.91702,1.83001 -12.43152,0.82036 -1.5145,-1.00967 -2.52417,-1.38829 -3.66004,-1.32519"
+       id="path12090-4" />
     <text
        xml:space="preserve"
        style="font-size:4.9389px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';display:inline;stroke-width:0.264583"
-       x="133.51253"
-       y="152.90802"
-       id="text12160"><tspan
+       x="130.44905"
+       y="55.310986"
+       id="text12160-7"><tspan
          sodipodi:role="line"
-         id="tspan12158"
+         id="tspan12158-8"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.264583"
-         x="133.51253"
-         y="152.90802">1</tspan></text>
+         x="130.44905"
+         y="55.310986">1</tspan></text>
     <rect
-       style="display:inline;fill:#dcebff;fill-opacity:1;stroke:none;stroke-width:0.670088;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       id="rect12164"
+       style="display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.670088;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect12164-4"
        width="2.2717507"
        height="3.5338337"
-       x="139.88606"
-       y="152.59247" />
+       x="136.82259"
+       y="54.995434" />
     <text
        xml:space="preserve"
        style="font-size:4.9389px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';display:inline;stroke-width:0.264583"
-       x="139.88603"
-       y="155.62146"
-       id="text12168"><tspan
+       x="136.82256"
+       y="58.024426"
+       id="text12168-5"><tspan
          sodipodi:role="line"
-         id="tspan12166"
+         id="tspan12166-0"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.264583"
-         x="139.88603"
-         y="155.62146">2</tspan></text>
+         x="136.82256"
+         y="58.024426">2</tspan></text>
     <rect
-       style="display:inline;fill:#dcebff;fill-opacity:1;stroke:none;stroke-width:0.670088;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       id="rect12172"
+       style="display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.670088;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect12172-3"
        width="2.2717507"
        height="3.5338337"
-       x="146.63823"
-       y="155.24286" />
+       x="143.57475"
+       y="57.645824" />
     <text
        xml:space="preserve"
        style="font-size:4.9389px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';display:inline;stroke-width:0.264583"
-       x="146.6382"
-       y="158.27185"
-       id="text12176"><tspan
+       x="143.57472"
+       y="60.674816"
+       id="text12176-6"><tspan
          sodipodi:role="line"
-         id="tspan12174"
+         id="tspan12174-1"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.264583"
-         x="146.6382"
-         y="158.27185">3</tspan></text>
+         x="143.57472"
+         y="60.674816">3</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:4.9389px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';display:inline;stroke-width:0.264583"
-       x="152.69618"
-       y="160.98535"
-       id="text12184"><tspan
+       x="149.63271"
+       y="63.388317"
+       id="text12184-0"><tspan
          sodipodi:role="line"
-         id="tspan12182"
+         id="tspan12182-6"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.264583"
-         x="152.69618"
-         y="160.98535">4</tspan></text>
+         x="149.63271"
+         y="63.388317">4</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:4.9389px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';display:inline;fill:#000000;fill-opacity:1;stroke-width:0.264583"
-       x="160.07939"
-       y="163.63568"
-       id="text12192"><tspan
+       x="157.01591"
+       y="66.038651"
+       id="text12192-3"><tspan
          sodipodi:role="line"
-         id="tspan12190"
+         id="tspan12190-2"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke-width:0.264583"
-         x="160.07939"
-         y="163.63568">5</tspan></text>
+         x="157.01591"
+         y="66.038651">5</tspan></text>
     <rect
        style="display:inline;fill:#000000;fill-opacity:0;stroke:none;stroke-width:1.72725;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       id="rect12196"
+       id="rect12196-0"
        width="17.98469"
        height="2.9658961"
-       x="203.29111"
-       y="80.504181"
+       x="158.48538"
+       y="-6.2541661"
        transform="rotate(25.515903)" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;display:inline;fill:#000000;fill-opacity:1;stroke-width:0.264583"
-       x="200.8793"
-       y="82.877899"
-       id="text12202"
+       x="156.07358"
+       y="-3.8804479"
+       id="text12202-6"
        transform="rotate(25.515903)"><tspan
          sodipodi:role="line"
-         id="tspan12200"
+         id="tspan12200-1"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke-width:0.264583"
-         x="200.8793"
-         y="82.877899">［kWh/m<tspan
+         x="156.07358"
+         y="-3.8804479">［kWh/m<tspan
    style="font-size:65%;baseline-shift:super;fill:#000000;fill-opacity:1"
-   id="tspan12198">3</tspan>･d］</tspan></text>
+   id="tspan12198-5">3</tspan>･d］</tspan></text>
     <rect
-       style="display:inline;fill:#dcebff;fill-opacity:1;stroke:none;stroke-width:0.560107;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       id="rect11930"
+       style="display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.560107;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect11930-5"
        width="8.8345861"
        height="4.5435004"
-       x="121.96452"
-       y="153.34979" />
+       x="118.90105"
+       y="55.752758" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;display:inline;stroke-width:0.264583"
-       x="122.09071"
-       y="157.13599"
-       id="text11934"><tspan
+       x="119.02724"
+       y="59.538952"
+       id="text11934-4"><tspan
          sodipodi:role="line"
-         id="tspan11932"
+         id="tspan11932-7"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.264583"
-         x="122.09071"
-         y="157.13599">夏至</tspan></text>
+         x="119.02724"
+         y="59.538952">夏至</tspan></text>
     <rect
-       style="display:inline;fill:#dcebff;fill-opacity:1;stroke:none;stroke-width:0.560107;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       id="rect11946"
+       style="display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.560107;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect11946-6"
        width="8.8345861"
        height="4.5435004"
-       x="121.71208"
-       y="175.31006" />
+       x="118.64861"
+       y="77.713028" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;display:inline;stroke-width:0.264583"
-       x="121.8383"
-       y="179.09625"
-       id="text11950"><tspan
+       x="118.77483"
+       y="81.499222"
+       id="text11950-5"><tspan
          sodipodi:role="line"
-         id="tspan11948"
+         id="tspan11948-6"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.264583"
-         x="121.8383"
-         y="179.09625">秋分</tspan></text>
+         x="118.77483"
+         y="81.499222">秋分</tspan></text>
     <rect
-       style="display:inline;fill:#dcebff;fill-opacity:1;stroke:none;stroke-width:0.560107;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       id="rect11954"
+       style="display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.560107;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect11954-9"
        width="8.8345861"
        height="4.5435004"
-       x="121.8383"
-       y="169.88306" />
+       x="118.77483"
+       y="72.286026" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;display:inline;stroke-width:0.264583"
-       x="121.96449"
-       y="173.66931"
-       id="text11958"><tspan
+       x="118.90102"
+       y="76.072281"
+       id="text11958-3"><tspan
          sodipodi:role="line"
-         id="tspan11956"
+         id="tspan11956-7"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.264583"
-         x="121.96449"
-         y="173.66931">春分</tspan></text>
+         x="118.90102"
+         y="76.072281">春分</tspan></text>
     <rect
-       style="display:inline;fill:#dcebff;fill-opacity:1;stroke:none;stroke-width:0.560107;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
-       id="rect11938"
+       style="display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.560107;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect11938-4"
        width="8.8345861"
        height="4.5435004"
-       x="121.8383"
-       y="179.60114" />
+       x="118.77483"
+       y="82.004105" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;display:inline;stroke-width:0.264583"
-       x="121.96449"
-       y="183.38733"
-       id="text11942"><tspan
+       x="118.90102"
+       y="85.790298"
+       id="text11942-5"><tspan
          sodipodi:role="line"
-         id="tspan11940"
+         id="tspan11940-2"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.264583"
-         x="121.96449"
-         y="183.38733">冬至</tspan></text>
+         x="118.90102"
+         y="85.790298">冬至</tspan></text>
     <path
        style="display:inline;fill:none;stroke:#ffffff;stroke-width:0;stroke-dasharray:none"
-       d="M 197.00073,139.56666 V 155.2165"
-       id="path8054" />
+       d="M 10.4303,44.4938 V 60.14364"
+       id="path14017-4" />
+    <path
+       style="display:inline;fill:#000000;stroke:#000000;stroke-width:0"
+       d="M 11.69238,44.24139 V 55.09531"
+       id="path3" />
+    <path
+       style="display:inline;fill:#000000;stroke:#000000;stroke-width:0"
+       d="m 189.1203,36.858203 v 11.86359"
+       id="path4" />
+    <path
+       style="display:inline;fill:#000000;stroke:#000000;stroke-width:0"
+       d="m 115.68807,7.13614 h 16.15467"
+       id="path5" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52777px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';word-spacing:0px;stroke-width:0.264583"
+       x="143.05243"
+       y="86.093582"
+       id="text3505"><tspan
+         sodipodi:role="line"
+         id="tspan3503"
+         style="stroke-width:0.264583"
+         x="143.05243"
+         y="86.093582">　　　南壁面</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.264583"
+         x="143.05243"
+         y="90.927452"
+         id="tspan6">夏至：約1.5kWh/m<tspan
+   style="font-size:65%;baseline-shift:super"
+   id="tspan3617">3</tspan>･d</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0"
+       d="M 151.00542,81.625872 123.29685,61.078382"
+       id="path3507"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52777px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';word-spacing:0px;stroke-width:0.264583"
+       x="152.89668"
+       y="22.924538"
+       id="text9"><tspan
+         sodipodi:role="line"
+         id="tspan7"
+         style="stroke-width:0.264583"
+         x="152.89668"
+         y="22.924538">　　　東壁面</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.264583"
+         x="152.89668"
+         y="27.75841"
+         id="tspan9">夏至：約3kWh/m<tspan
+   style="font-size:65%;baseline-shift:super"
+   id="tspan8">3</tspan>･d</tspan></text>
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:0.4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 167.74137,30.476008 143.93751,50.686632"
+       id="path9"
+       sodipodi:nodetypes="cc" />
     <path
        style="display:inline;fill:none;stroke:#ffffff;stroke-width:0;stroke-dasharray:none"
        d="m 13.49377,142.09083 v 15.64984"
        id="path14017" />
-    <path
-       style="fill:#000000;stroke-width:0;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 111.76172,102.09375 h 17.78906"
-       id="path1" />
-    <path
-       style="fill:#000000;stroke-width:0;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 108.66797,192.58594 h 26.29687"
-       id="path2" />
     <text
        xml:space="preserve"
        style="font-size:3.52777px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:0;stroke-dasharray:none;stroke-dashoffset:0"
-       x="30.91703"
-       y="202.99733"
+       x="27.635612"
+       y="264.79736"
        id="text2"><tspan
          sodipodi:role="line"
          id="tspan2"
          style="stroke-width:0"
-         x="30.91703"
-         y="202.99733">公益社団法人 日本建築衛生管理教育センター「新建築物の環境衛生管理第2版第1刷」上巻171頁 表3-4-5(1)を基に作成</tspan></text>
+         x="27.635612"
+         y="264.79736">公益社団法人 日本建築衛生管理教育センター「新建築物の環境衛生管理第2版第1刷」上巻171頁 表3-4-5(1)を基に作成</tspan></text>
+    <rect
+       style="display:inline;fill:#dcebff;fill-opacity:1;stroke:none;stroke-width:0.560107;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect1"
+       width="8.8345861"
+       height="4.5435004"
+       x="219.44792"
+       y="21.721508" />
+    <path
+       style="fill:#ffffff;fill-opacity:0.52549;stroke:#000000;stroke-width:7.9375e-09;stroke-dasharray:none;stroke-dashoffset:0"
+       d="m 118.14804,117.13358 h 8.75045"
+       id="path6" />
+    <path
+       style="fill:#ffffff;fill-opacity:0.52549;stroke:#000000;stroke-width:7.9375e-09;stroke-dasharray:none;stroke-dashoffset:0"
+       d="m 59.629433,47.606954 v 9.570802"
+       id="path7" />
   </g>
 </svg>
