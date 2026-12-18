@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="../../style.css">
+
+    <script>
+    window.MathJax = {
+        chtml: {
+        scale: 1.0 /* 全体の数式を1.1倍（110%）にする */
+        }
+    };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <title>2020-23</title>
+
+</head>
+
+<body>
+  <div id="tabs">
+    <ul id="tabss">
+      <li><a href="#tab1">問題</a></li>
+      <li><a href="#tab2">解答</a></li>
+    </ul>
+
+    <div id="tab1">
+      <p>2020年</p>
+      <p><span class="bold">問題23</span>&emsp;通常の室内における，人体各部位の温度が低い順番に並んでいるものとして，<span class="bold">最も適当な</span>ものは次のうちどれか．</span></p>
+      <p><span class="bold">（1）</span>顔&nbsp;＜&nbsp;直腸&nbsp;＜&nbsp;足
+      <p><span class="bold">（2）</span>顔&nbsp;＜&nbsp;足 ＜ 直腸
+      <p><span class="bold">（3）</span>直腸&nbsp;＜&nbsp;顔&nbsp;＜&nbsp;足
+      <p><span class="bold">（4）</span>足&nbsp;＜&nbsp;直腸&nbsp;＜&nbsp;顔
+      <p><span class="bold">（5）</span>足&nbsp;＜&nbsp;顔&nbsp;＜&nbsp;直腸
+   </div>
+
+    <div id="tab2">
+      <p>2020年</p>
+      <p class="bold">問題23&emsp;正解（5）&emsp;頻出度AAA</span></p>
+      <p>一般環境では，直腸温＞顔の皮膚温＞手の皮膚温＞足の皮膚温となる．
+      <p><span class="bold">2020-23-1図</span>は，周囲の気温と人体各部の温度を示したグラフである．気温が下がると体内温度を代表する直腸の温度と顔，手足の身体表層部の温度の差が大きくなることが分かる．
+      <p class="cap">2020-23-1図&emsp;気温と人体各部の温度
+      <div class="container">
+          <img src="../../images/image_2/気温と人体各部の温度.svg" alt="気温と人体各部の温度">
+      </div>
+      <p class="source">出典 公益財団法人日本建築衛生管理教育センター<br>新建築物の環境衛生管理第2版第1刷 中巻13頁 図4-2-1(1)        
+      <p>人間の重要な臓器のある頭部や体幹の温度は環境条件にかかわらず約37℃で一定の狭い範囲に保たれている．このように，外気温が変動しても影響を受けにくい身体内部を核心部といい，その温度を核心温という．体温とは普通この核心温を言う．それに対して外気温の変動によりその温度も影響を受ける部分を外層部といい，その温度を外層温という．
+      <p>深部体温が一定に保たれるのは，恒常性（ホメオスタシス）の一例であり，恒常性が保たれるのは，健康の前提である．
+      <p>核心温の指標として，直腸温・食道温・鼓膜温・<ruby>舌下<rt>ぜっか</rt></ruby>温・<ruby>腋下<rt>えきか</rt></ruby>温等が状況に応じて用いられる．直腸温は外気の影響を受けにくく，最も核心温に近い．
+
+      <p>&emsp;</p>
+      <p>&emsp;</p>
+    </div>
+
+    <div id="buttons">
+      <button type="button" class="btn-outline" onclick="location.href='2020-24.html'">次問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='2020-22.html'">前問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='../../index.html'">ホームへ</button>
+      <a href="../../sakuin.html" target="_blank">
+      <button type="button" class="btn-outline">索　引</button>
+      </a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script>
+    $(function() {
+      // 1. タブを初期化
+      $("#tabs").tabs();
+
+      // 2. URLにテキストフラグメントが含まれている場合，タブ2を強制的に開く
+      if (window.location.hash.indexOf('tab2') !== -1) {
+        // タブ2（0から数えて2番目なので「1」を指定）を選択状態にする
+        $("#tabs").tabs("option", "active", 1);
+      }
+    });
+  </script>
+
+</body>
+</html>

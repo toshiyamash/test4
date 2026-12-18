@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="../../style.css">
+
+    <script>
+    window.MathJax = {
+        chtml: {
+        scale: 0.9 /* 全体の数式を1.1倍（110%）にする */
+        }
+    };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <title>2020-25</title>
+
+</head>
+
+<body>
+  <div id="tabs">
+    <ul id="tabss">
+      <li><a href="#tab1">問題</a></li>
+      <li><a href="#tab2">解答</a></li>
+    </ul>
+
+    <div id="tab1">
+      <p>2020年</p>
+      <p><span class="bold">問題25</span>&emsp;温熱条件の快適性に関する次の記述のうち，<span class="bold">最も不適当な</span>ものはどれか．</span></p>
+      <p><span class="bold">（1）</span>温冷感とは心理反応であり，人間の主観的評価による指標である．
+      <p><span class="bold">（2）</span>快適感は，核心温の状態に関わらず一定である．
+      <p><span class="bold">（3）</span>一般に，平均皮膚温が33～34℃の時に温熱的中性申告が得られる．
+      <p><span class="bold">（4）</span>温熱的快適感とは，熱環境に対して満足感を表現できる心の状態をいう．
+      <p><span class="bold">（5）</span>快適感尺度には，諸外国で開発されたものを日本語に翻訳して用いられているものが多く，言語による違いが生じる．
+   </div>
+
+    <div id="tab2">
+      <p>2020年</p>
+      <p class="bold">問題25&emsp;正解（2）&emsp;頻出度AA</span></p>
+      <p>手に温熱刺激を与えた実験では，温冷感は核心温の状態にかかわらず一定であるが，快適感は核心温の影響を受け，低体温では冷刺激に対して不快に感じ，高体温では快適に感じる．
+      <p><span class="bold">-(1) </span>，<span class="bold">-(3) </span>，<span class="bold">-(4) </span>温熱環境の評価のための実験では，温冷感や快適感がアンケートや問診などで調査される．
+      <p>その結果は被験者の心理反応であり，主観的評価による指標となる．多くの実験から平均皮膚温と温冷感申告には，皮膚温が低いと寒い，皮膚温が高いと暑いと感じる一次相関が見られる．温熱的中性申告を得られるときの平均皮膚温は33～34℃，35℃を超えると暑さを感じ，31℃を下回ると寒さによる不快感が強まる．
+      <p class=""><span class="bold">-(5) </span>『これらの温冷感，快適感尺度は諸外国で開発されたものを日本語に翻訳して用いられているものが多く，言語によるニュアンスの違いがしば しば問題にされる．たとえば，英語尺度では「暑くもなく寒くもない状態」(温熱的中性状態)が最も快適となるが，日本語ではしばしば温熱的中性状態よりも夏期は「やや涼しい」冬季は「やや暖かい」状態がより積極的に「快適な」側に評価される傾向がある．<br>
+      これらの尺度の使用には，以上のようなことに留意して，適切なものを選ぶ必要がある』（公益社団法人 日本建築衛生管理教育センター「新建築物の環境衛生管理第2版第1刷」中巻21頁）．
+
+      <p>&emsp;</p>
+      <p>&emsp;</p>
+    </div>
+
+    <div id="buttons">
+      <button type="button" class="btn-outline" onclick="location.href='2020-26.html'">次問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='2020-24.html'">前問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='../../index.html'">ホームへ</button>
+      <a href="../../sakuin.html" target="_blank">
+      <button type="button" class="btn-outline">索　引</button>
+      </a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script>
+    $(function() {
+      // 1. タブを初期化
+      $("#tabs").tabs();
+
+      // 2. URLにテキストフラグメントが含まれている場合，タブ2を強制的に開く
+      if (window.location.hash.indexOf('tab2') !== -1) {
+        // タブ2（0から数えて2番目なので「1」を指定）を選択状態にする
+        $("#tabs").tabs("option", "active", 1);
+      }
+    });
+  </script>
+
+</body>
+</html>
