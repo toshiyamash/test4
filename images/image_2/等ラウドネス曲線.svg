@@ -2,13 +2,13 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="176.28783mm"
-   height="120.10865mm"
-   viewBox="0 0 176.28783 120.10865"
+   width="184.55486mm"
+   height="122.87339mm"
+   viewBox="0 0 184.55486 122.87339"
    version="1.1"
    id="svg5"
-   inkscape:version="1.1.1 (3bf5ae0d25, 2021-09-20)"
-   sodipodi:docname="2021-32-3等ラウドネス曲線.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="等ラウドネス曲線.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -24,13 +24,13 @@
      inkscape:pagecheckerboard="0"
      inkscape:document-units="mm"
      showgrid="true"
-     inkscape:zoom="0.38217594"
-     inkscape:cx="397.72258"
-     inkscape:cy="477.52876"
+     inkscape:zoom="0.76435188"
+     inkscape:cx="367.63172"
+     inkscape:cy="419.30949"
      inkscape:window-width="1920"
-     inkscape:window-height="1017"
-     inkscape:window-x="-8"
-     inkscape:window-y="-8"
+     inkscape:window-height="972"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
      inkscape:window-maximized="1"
      inkscape:current-layer="layer3"
      inkscape:snap-global="false"
@@ -38,12 +38,17 @@
      inkscape:snap-others="false"
      inkscape:snap-grids="false"
      inkscape:snap-to-guides="false"
-     inkscape:object-nodes="false">
+     inkscape:object-nodes="false"
+     inkscape:showpageshadow="2"
+     inkscape:deskcolor="#d1d1d1">
     <inkscape:grid
        type="xygrid"
        id="grid861"
-       originx="-13.921191"
-       originy="-77.700221" />
+       originx="-12.94212"
+       originy="-76.721147"
+       spacingy="1"
+       spacingx="1"
+       units="mm" />
   </sodipodi:namedview>
   <defs
      id="defs2">
@@ -61,7 +66,7 @@
      id="layer1"
      sodipodi:insensitive="true"
      style="display:none"
-     transform="translate(-13.921192,-77.70022)">
+     transform="translate(-12.942121,-76.721149)">
     <image
        y="74.547874"
        x="8.8415823"
@@ -77,7 +82,7 @@
      id="layer2"
      inkscape:label="Layer 2"
      style="display:inline"
-     transform="translate(-13.921192,-77.70022)">
+     transform="translate(-12.942121,-76.721149)">
     <rect
        style="opacity:1;fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none"
        id="rect918"
@@ -501,7 +506,7 @@
      id="layer4"
      inkscape:label="Layer 4"
      style="display:inline"
-     transform="translate(-13.921192,-77.70022)">
+     transform="translate(-12.942121,-76.721149)">
     <path
        style="opacity:1;fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none"
        d="m 43.788462,87.230767 c 7.476318,4.177764 17.020562,7.097506 30.201922,6.750002 2.235099,-0.04935 5.571604,-2.757776 10.384616,-0.173077 l 8.826923,4.759616 c 3.173077,2.163462 4.701924,2.336542 6.923077,0 1.34692,-1.497699 2.59278,-3.644735 3.80769,-5.71154"
@@ -568,7 +573,7 @@
      id="layer3"
      inkscape:label="Layer 3"
      style="display:inline"
-     transform="translate(-13.921192,-77.70022)">
+     transform="translate(-12.942121,-76.721149)">
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.54px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.264583"
@@ -1064,13 +1069,43 @@
          style="stroke-width:0.264583"
          x="56.064621"
          y="225.17853">等ラウドネス曲線</tspan></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:0.52549;stroke:#000000;stroke-width:7.9375e-09;stroke-dasharray:none"
+       id="rect1"
+       width="1.9581417"
+       height="3.1819804"
+       x="122.84283"
+       y="130.08052" />
+    <rect
+       style="fill:none;fill-opacity:0.52549;stroke:#000000;stroke-width:0.3;stroke-dasharray:none"
+       id="rect2"
+       width="73.185555"
+       height="40.141907"
+       x="123.33237"
+       y="127.8776" />
+    <path
+       style="fill:none;fill-opacity:0.52549;stroke:#000000;stroke-width:0;stroke-dasharray:none"
+       d="m 12.942121,127.1433 v 6.60873"
+       id="path2" />
+    <path
+       style="fill:none;fill-opacity:0.52549;stroke:#000000;stroke-width:0;stroke-dasharray:none"
+       d="m 99.345127,76.721149 h 7.098263"
+       id="path3" />
+    <path
+       style="fill:none;fill-opacity:0.52549;stroke:#000000;stroke-width:0;stroke-dasharray:none"
+       d="m 197.49698,142.3189 v 6.11919"
+       id="path4" />
+    <path
+       style="fill:none;fill-opacity:0.52549;stroke:#000000;stroke-width:0;stroke-dasharray:none"
+       d="M 94.449772,199.59454 H 101.7928"
+       id="path5" />
   </g>
   <g
      inkscape:groupmode="layer"
      id="layer5"
      inkscape:label="Layer 5"
      style="display:inline"
-     transform="translate(-13.921192,-77.70022)">
+     transform="translate(-12.942121,-76.721149)">
     <text
        xml:space="preserve"
        style="font-size:4.23333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';stroke-width:0.264583"
@@ -1118,69 +1153,69 @@
     <text
        xml:space="preserve"
        style="font-size:4.23333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';stroke-width:0.264583"
-       x="122.98837"
-       y="132.92308"
+       x="126.41512"
+       y="134.88123"
        id="text76358"><tspan
          sodipodi:role="line"
          id="tspan76356"
          style="stroke-width:0.264583"
-         x="122.98837"
-         y="132.92308">1つの曲線上の音は全て同じ大きさ</tspan></text>
+         x="126.41512"
+         y="134.88123">1つの曲線上の音は全て同じ大きさ</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:4.23333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';stroke-width:0.264583"
-       x="123.06692"
-       y="138.11539"
+       x="126.49367"
+       y="140.07353"
        id="text80090"><tspan
          sodipodi:role="line"
          id="tspan80088"
          style="stroke-width:0.264583"
-         x="123.06692"
-         y="138.11539">に聞こえる．</tspan></text>
+         x="126.49367"
+         y="140.07353">に聞こえる．</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:4.23333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';stroke-width:0.264583"
-       x="123.44726"
-       y="144.51923"
+       x="126.87401"
+       y="146.47737"
        id="text80842"><tspan
          sodipodi:role="line"
          id="tspan80840"
          style="stroke-width:0.264583"
-         x="123.44726"
-         y="144.51923">例えば40phonの曲線をたどると</tspan></text>
+         x="126.87401"
+         y="146.47737">例えば40phonの曲線をたどると</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:4.23333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';stroke-width:0.264583"
-       x="122.98837"
-       y="150.57692"
+       x="126.41512"
+       y="152.53506"
        id="text81498"><tspan
          sodipodi:role="line"
          id="tspan81496"
          style="stroke-width:0.264583"
-         x="122.98837"
-         y="150.57692">1000Hz・40dBと63Hz・60dBの</tspan></text>
+         x="126.41512"
+         y="152.53506">1000Hz・40dBと63Hz・60dBの</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:4.23333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';stroke-width:0.264583"
-       x="123.34804"
-       y="156.63463"
+       x="126.77479"
+       y="158.59277"
        id="text82118"><tspan
          sodipodi:role="line"
          id="tspan82116"
          style="stroke-width:0.264583"
-         x="123.34804"
-         y="156.63463">音が同じ大きさに聞こえることが</tspan></text>
+         x="126.77479"
+         y="158.59277">音が同じ大きさに聞こえることが</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:4.23333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';stroke-width:0.264583"
-       x="123.34804"
-       y="162.34615"
+       x="126.77479"
+       y="164.30429"
        id="text82518"><tspan
          sodipodi:role="line"
          id="tspan82516"
          style="stroke-width:0.264583"
-         x="123.34804"
-         y="162.34615">わかる</tspan></text>
+         x="126.77479"
+         y="164.30429">わかる</tspan></text>
     <path
        sodipodi:type="star"
        style="opacity:1;fill:#ffffff;stroke:#000000;stroke-width:1.58051;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
@@ -1264,17 +1299,17 @@
          sodipodi:role="line"
          style="stroke-width:0.264583"
          x="27.413986"
-         y="186.23523"
+         y="186.43924"
          id="tspan31239">として周波数の高い音には敏感（小さい音圧レ</tspan><tspan
          sodipodi:role="line"
          style="stroke-width:0.264583"
          x="27.413986"
-         y="191.83188"
+         y="192.23988"
          id="tspan29387">ベルの音も聞こえる）だが，周波数の低い音に</tspan><tspan
          sodipodi:role="line"
          style="stroke-width:0.264583"
          x="27.413986"
-         y="197.42853"
+         y="198.04054"
          id="tspan31255">は鈍感であることを示している．</tspan></text>
     <text
        xml:space="preserve"

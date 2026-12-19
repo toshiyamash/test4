@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="../../style.css">
+
+    <script>
+    window.MathJax = {
+        chtml: {
+        scale: 0.9 /* 全体の数式を1.1倍（110%）にする */
+        }
+    };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <title>2020-33</title>
+
+</head>
+
+<body>
+  <div id="tabs">
+    <ul id="tabss">
+      <li><a href="#tab1">問題</a></li>
+      <li><a href="#tab2">解答</a></li>
+    </ul>
+
+    <div id="tab1">
+      <p>2020年</p>
+      <p><span class="bold">問題33</span>&emsp;聴覚に関する次の記述のうち，<span class="bold">最も不適当な</span>ものはどれか．</span></p>
+      <p><span class="bold">（1）</span>加齢に伴い，低い周波数から聴力低下が起きる．
+      <p><span class="bold">（2）</span>超低周波空気振動は，低い周波数でヒトが聴き取ることができないものをいう．
+      <p><span class="bold">（3）</span>音の感覚の3要素は，音の大きさ，高さ，音色である．
+      <p><span class="bold">（4）</span>中耳は，鼓膜，耳小骨，鼓室，耳管等で構成されている．
+      <p><span class="bold">（5）</span>最も鋭敏な周波数は，4,000Hz付近である．
+   </div>
+
+    <div id="tab2">
+      <p>2020年</p>
+      <p class="bold">問題33&emsp;正解（1）&emsp;頻出度AAA
+      <p>加齢による聴力の低下は，8,000Hz付近の，高い周波数の音から始まる（普通の会話の音域は1,000Hz～4,000Hz）．
+      <p>一般に聴力低下の度合いは，女性より男性の方が大きい．
+      <p><span class="bold">-(2) </span>人間の可聴周波数は，20Hz～20,000Hz（20kHz）の約10オクターブであるが，人が音として聴こえない約20Hz以下の音を超低周波空気振動といい，超低周波空気振動と，周波数約100Hzまでの低い周波数の可聴音を合わせて低周波音という．逆に，約20kHz以上の周波数の音を超音波という．
+      <p><span class="bold">-(3) </span>人間の聴覚によって聞き分けられる音の性質として，大きさ，高さ，音色がある．これを音の三要素という（<span class="bold">2020-33-1表</span>参照）．
+      <p class="cap">2020-33-1表&emsp;音の感覚の3要素                        
+      <table>
+          <tbody>
+              <tr>
+                  <td nowrap>音の大きさ</td>
+                  <td>主に音圧レベルに関係する．</td>
+              </tr>
+              <tr>
+                  <td>音の高さ</td>
+                  <td>周波数に関係する．</td>
+              </tr>
+              <tr>
+                  <td>音色</td>
+                  <td>その音に特有の総合的感覚で周波数成分とその強弱，音の波形の時間的変化，周波数成分の時間的変化等に関係する．</td>
+              </tr>
+          </tbody>
+      </table>        
+      <p><span class="bold">-(4) </span>耳の構造は<span class="bold">2020-33-1図</span>参照．    
+      <p class="cap">2020-33-1図&emsp;耳の構造
+      <div class="container">
+          <img src="../../images/image_2/耳の構造.svg" alt="耳の構造">
+      </div>
+      <p class="source">出典&emsp;たなか耳鼻咽喉科</span><br>
+          http://www.tanaka-ent.or.jp/mimi-kozo.html<br>
+          を基に作成
+      <p><span class="bold">-(5) </span>人間の聴覚の周波数特性を表す「等ラウドネス曲線（<span class="bold">2020-33-2図</span>）」を見ると，曲線がみな4,000Hz付近で垂れ下がっている．これは人間の耳は4,000Hz付近の音に最も敏感な（小さな音圧レベルでも聞こえる）ことを示している．
+      <p class="cap">2020-33-2図&emsp;等ラウドネス曲線
+      <div class="container">
+          <img src="../../images/image_2/等ラウドネス曲線.svg" alt="等ラウドネス曲線">
+      </div>          
+
+      <p>&emsp;</p>
+      <p>&emsp;</p>
+    </div>
+
+    <div id="buttons">
+      <button type="button" class="btn-outline" onclick="location.href='2020-34.html'">次問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='2020-32.html'">前問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='../../index.html'">ホームへ</button>
+      <a href="../../sakuin.html" target="_blank">
+      <button type="button" class="btn-outline">索　引</button>
+      </a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script>
+    $(function() {
+      // 1. タブを初期化
+      $("#tabs").tabs();
+
+      // 2. URLにテキストフラグメントが含まれている場合，タブ2を強制的に開く
+      if (window.location.hash.indexOf('tab2') !== -1) {
+        // タブ2（0から数えて2番目なので「1」を指定）を選択状態にする
+        $("#tabs").tabs("option", "active", 1);
+      }
+    });
+  </script>
+
+</body>
+</html>

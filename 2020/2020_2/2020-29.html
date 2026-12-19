@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="../../style.css">
+
+    <script>
+    window.MathJax = {
+        chtml: {
+        scale: 0.9 /* 全体の数式を1.1倍（110%）にする */
+        }
+    };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <title>2020-29</title>
+
+</head>
+
+<body>
+  <div id="tabs">
+    <ul id="tabss">
+      <li><a href="#tab1">問題</a></li>
+      <li><a href="#tab2">解答</a></li>
+    </ul>
+
+    <div id="tab1">
+      <p>2020年</p>
+      <p><span class="bold">問題29</span>&emsp;ヒトが不快感を覚えるとされている室内の二酸化炭素濃度として，<span class="bold">最も適当な</span>ものは次のうちどれか．
+      <p><span class="bold">（1）</span>0.5％
+      <p><span class="bold">（2）</span>1～2％
+      <p><span class="bold">（3）</span>3～4％
+      <p><span class="bold">（4）</span>6％
+      <p><span class="bold">（5）</span>7～10％
+   </div>
+
+    <div id="tab2">
+      <p>2020年</p>
+      <p class="bold">問題29&emsp;正解（2）&emsp;頻出度AAA</span></p>
+      <p>ヒトが不快感を覚える二酸化炭素濃度は1～2％である（<span class="bold">2020-29-1表</span>参照）． 
+      <p class="cap">2020-29-1表&emsp;二酸化炭素濃度の影響                       
+      <table>
+          <tr>
+              <td class="textcenter">濃度［％］</td>
+              <td class="textcenter">症状</td>
+          </tr>
+          <tr>
+              <td class="textcenter">0.55</td>
+              <td>6時間曝露で，症状なし．</td>
+          </tr>
+          <tr>
+              <td class="textcenter">1～2</td>
+              <td>不快感が起こる．</td>
+          </tr>
+          <tr>
+              <td class="textcenter">3～4</td>
+              <td>呼吸中枢が刺激されて呼吸の増加，脈拍・血圧の上昇，頭痛，めまい等の症状が現れる．</td>
+          </tr>
+          <tr>
+              <td class="textcenter">6</td>
+              <td>呼吸困難となる．</td>
+          </tr>
+          <tr>
+              <td class="textcenter">7～10</td>
+              <td>数分間で意識不明となり，チアノーゼが起こり死亡する．</td>
+          </tr>
+      </table>
+      <p>ちなみに，新鮮空気の二酸化炭素濃度はおよそ0.04％，人の呼気（吐く息）には約4％の二酸化炭素が含まれる．
+
+      <p>&emsp;</p>
+      <p>&emsp;</p>
+    </div>
+
+    <div id="buttons">
+      <button type="button" class="btn-outline" onclick="location.href='2020-30.html'">次問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='2020-28.html'">前問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='../../index.html'">ホームへ</button>
+      <a href="../../sakuin.html" target="_blank">
+      <button type="button" class="btn-outline">索　引</button>
+      </a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script>
+    $(function() {
+      // 1. タブを初期化
+      $("#tabs").tabs();
+
+      // 2. URLにテキストフラグメントが含まれている場合，タブ2を強制的に開く
+      if (window.location.hash.indexOf('tab2') !== -1) {
+        // タブ2（0から数えて2番目なので「1」を指定）を選択状態にする
+        $("#tabs").tabs("option", "active", 1);
+      }
+    });
+  </script>
+
+</body>
+</html>

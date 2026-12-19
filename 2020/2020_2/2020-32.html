@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="../../style.css">
+
+    <script>
+    window.MathJax = {
+        chtml: {
+        scale: 0.9 /* 全体の数式を1.1倍（110%）にする */
+        }
+    };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <title>2020-32</title>
+
+</head>
+
+<body>
+  <div id="tabs">
+    <ul id="tabss">
+      <li><a href="#tab1">問題</a></li>
+      <li><a href="#tab2">解答</a></li>
+    </ul>
+
+    <div id="tab1">
+      <p>2020年</p>
+      <p><span class="bold">問題32</span>&emsp;室内空気汚染とその健康障害との組合せとして，<span class="bold">最も不適当な</span>ものは次のうちどれか．</span></p>
+      <p><span class="bold">（1）</span>レジオネラ属菌<span class="connectLine">　　　　</span>肺がん
+      <p><span class="bold">（2）</span>二酸化窒素<span class="connectLine">　　　　　　</span>慢性気管支炎
+      <p><span class="bold">（3）</span>オゾン<span class="connectLine">　　　　　　　　</span>肺気腫
+      <p><span class="bold">（4）</span>ホルムアルデヒド<span class="connectLine">　　　</span><ruby>喘<rt>ぜん</rt></ruby>息様気管支炎
+      <p><span class="bold">（5）</span>ハウスダスト<span class="connectLine">　　　　　</span>アレルギー性疾息
+   </div>
+
+    <div id="tab2">
+      <p>2020年</p>
+      <p class="bold">問題32&emsp;正解（1）&emsp;頻出度AAA</span></p>
+      <p>レジオネラ属菌は，レジオネラ症の病原体であるが，肺がんの原因となることはない．
+      <p>室内汚染物質による健康被害は，急性影響と慢性影響に分けられる（<span class="bold">2020-32-1表</span>参照）．
+      <p class="cap">2020-32-1表&emsp;室内汚染物質による急性影響と慢性影響
+      <table>
+          <tr>
+            <td width="50%" class="textcenter">急性影響</td>
+            <td class="textcenter">慢性影響</td>
+          </tr>
+          <tr>
+            <td>
+              <p>1）シックビル症候群
+              <p>2）感染症
+              <p class="10">レジオネラ症，インフルエンザ･感冒等
+              <p>3）アレルギー疾患
+              <p class="10">過敏性肺炎，気管支<ruby>喘<rt>ぜん</rt></ruby>息等
+              <p>4）有害物質中毒
+              <p class="10">オゾンが肺気腫，ホルムアルデヒドが喘息様気管支炎の原因となる．
+                
+            <td>
+              <p>1）発癌
+              <p>2）慢性閉塞性肺疾患（COPD）
+              <p class="10">慢性気管支炎，肺気腫の二つを慢性閉塞性肺疾患という．<br>
+              肺気腫は気管支の末端の気腔が破壊され，排気が困難となり肺が過膨張になった状態である．<br>
+              慢性気管支炎は，2年間以上の間継続して3カ月以上，毎日<ruby>痰<rt>たん</rt></ruby>を伴う咳が出る場合を言う．<br>
+              喫煙はCOPDの主な発生原因であり，原因の80～90%を占める．
+              <p class="10">二酸化窒素による慢性症状として，慢性気管支炎，胃腸障害，不眠症等を起こすことがある．
+            </td>         
+          </tr>
+      </table>
+
+      <p>&emsp;</p>
+      <p>&emsp;</p>
+    </div>
+
+    <div id="buttons">
+      <button type="button" class="btn-outline" onclick="location.href='2020-33.html'">次問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='2020-31.html'">前問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='../../index.html'">ホームへ</button>
+      <a href="../../sakuin.html" target="_blank">
+      <button type="button" class="btn-outline">索　引</button>
+      </a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script>
+    $(function() {
+      // 1. タブを初期化
+      $("#tabs").tabs();
+
+      // 2. URLにテキストフラグメントが含まれている場合，タブ2を強制的に開く
+      if (window.location.hash.indexOf('tab2') !== -1) {
+        // タブ2（0から数えて2番目なので「1」を指定）を選択状態にする
+        $("#tabs").tabs("option", "active", 1);
+      }
+    });
+  </script>
+
+</body>
+</html>
