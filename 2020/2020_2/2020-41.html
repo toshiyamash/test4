@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="../../style.css">
+
+    <script>
+    window.MathJax = {
+        chtml: {
+        scale: 0.9 /* 全体の数式を1.1倍（110%）にする */
+        }
+    };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <title>2020-41</title>
+
+</head>
+
+<body>
+  <div id="tabs">
+    <ul id="tabss">
+      <li><a href="#tab1">問題</a></li>
+      <li><a href="#tab2">解答</a></li>
+    </ul>
+
+    <div id="tab1">
+      <p>2020年</p>
+      <p><span class="bold">問題41</span>&emsp;飲用水汚染事故の発生原因として，<span class="bold">最も不適当な</span>ものは次のうちどれか．
+      <p><span class="bold">（1）</span>ノロウイルス
+      <p><span class="bold">（2）</span>アニサキス
+      <p><span class="bold">（3）</span>カンピロバクター・ジェジュニ
+      <p><span class="bold">（4）</span>病原性大腸菌
+      <p><span class="bold">（5）</span>赤痢アメーバ
+    </div>
+
+    <div id="tab2">
+      <p>2020年</p>
+      <p class="bold">問題41&emsp;正解（2）&emsp;頻出度AAA</span></p>
+      <p>アニサキスは魚の寄生虫で，刺身など魚を生食することによって食中毒（アニサキス症）を引き起す．アニサキスは飲用水を汚染することはない．ほかはいずれも水系感染症の病原体となる．
+      <p>代表的な水系感染症とその病原体を<span class="bold">2020-41-1表</span>に示す．
+      <p class="cap">2020-41-1表&emsp;水系感染症
+      <table>
+          <tbody>
+              <tr>
+                  <td class="textcenter">病原体</td>
+                  <td class="textcenter">感染症</td>
+              </tr>
+              <tr>
+                  <td>細菌</td>
+                  <td>三類感染症<br>
+                  （コレラ，細菌性赤痢，腸管出血性大腸菌感染症，腸チフス，パラチフス）
+                  </td>
+              </tr>
+              <tr>
+                  <td>ウイルス</td>
+                  <td>A型肝炎ウイルス，急性灰白髄炎（ポリオ），ノロウイルス，ロタウイルス
+                  </td>
+              </tr>
+              <tr>
+                  <td>原虫</td>
+                  <td>アメーバ赤痢，クリプトスポリジウム症等</td>
+              </tr>
+          </tbody>
+      </table>        
+      <p><span class="bold">-(3) </span>カンピロバクター・ジェジュニは，カンピロバクター腸炎を引き起す細菌である．鶏・牛の糞や精肉から飲料水が汚染され集団下痢症状等を引き起こす（<span class="bold">2020-41-1図</span>参照）．       
+      <p class="cap">2020-41-1図&emsp;カンピロバクター・ジェジュニ
+      <div class="container">
+          <img src="../../images/image_2/カンピロバクター・ジェジュニ.svg" alt="カンピロバクター・ジェジュニ法">
+      </div>
+      <p class="source">出典&nbsp;さいたま市サイエンスナビ<br>https://www.city.saitama.lg.jp/sciencenavi/tanoshimu/004/p075257.html 
+
+      <p>&emsp;</p>
+      <p>&emsp;</p>
+    </div>
+
+    <div id="buttons">
+      <button type="button" class="btn-outline" onclick="location.href='2020-42.html'">次問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='2020-40.html'">前問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='../../index.html'">ホームへ</button>
+      <a href="../../sakuin.html" target="_blank">
+      <button type="button" class="btn-outline">索　引</button>
+      </a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script>
+    $(function() {
+      // 1. タブを初期化
+      $("#tabs").tabs();
+
+      // 2. URLにテキストフラグメントが含まれている場合，タブ2を強制的に開く
+      if (window.location.hash.indexOf('tab2') !== -1) {
+        // タブ2（0から数えて2番目なので「1」を指定）を選択状態にする
+        $("#tabs").tabs("option", "active", 1);
+      }
+    });
+  </script>
+
+</body>
+</html>

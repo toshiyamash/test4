@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="../../style.css">
+
+    <script>
+    window.MathJax = {
+        chtml: {
+        scale: 0.9 /* 全体の数式を1.1倍（110%）にする */
+        }
+    };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <title>2020-44</title>
+
+</head>
+
+<body>
+  <div id="tabs">
+    <ul id="tabss">
+      <li><a href="#tab1">問題</a></li>
+      <li><a href="#tab2">解答</a></li>
+    </ul>
+
+    <div id="tab1">
+      <p>2020年</p>
+      <p><span class="bold">問題44</span>&emsp;クリプトスポリジウム症とその病原体に関する次の記述のうち，<span class="bold">最も不適当な</span>ものはどれか．
+      <p><span class="bold">（1）</span>感染した哺乳類の糞便が感染源となる．
+      <p><span class="bold">（2）</span>大きさ4～6µm の原虫である．
+      <p><span class="bold">（3）</span>感染すると，2～5日後に下痢や腹痛等の症状が表れる．
+      <p><span class="bold">（4）</span>特定の環境下では，2～6カ月間感染力を維持する．
+      <p><span class="bold">（5）</span>対策として，給水栓末端における遊離残留塩素濃度を，0.2mg/L以上に保つことが重要である．
+    </div>
+
+    <div id="tab2">
+      <p>2020年</p>
+      <p class="bold">問題44&emsp;正解（5）&emsp;頻出度AAA</span></p>
+      <p>クリプトスポリジウム原虫は消毒塩素に抵抗性をもつ（塩素が効かない）．
+      <p>クリプトスポリジウムは，塩素消毒のバクテリア不活化の指標であるCT値<sup>※</sup>が7,000前後で，塩素消毒は無効である．
+      <p>※ CT値はバクテリアが不活化する薬剤への感受性の指標である．CT値=塩素濃度［mg/L］× 接触時間［min］
+      <p>一般の大腸菌のCT値が0.04程度なのに対して，クリプトスポリジウムのCT値は7,000前後である．遊離残留塩素濃度を，0.2mg/Lで計算すると，一般の大腸菌が，0.2分（0.04÷0.2）＝10秒前後で不活化するのに対して，クリプトスポリジウムは，35,000分（7,000÷0.2）=24日強なので，クリプトスポリジウムの塩素滅菌はほとんど不可能である．
+      <p>クリプトスポリジウム症は人畜共通性の消化器感染症である．
+      <p>感染症法で五類感染症に指定されている．
+      <p>病原体のクリプトスポリジウムは大きさ4～6μmの原虫である．
+      <p>クリプトスポリジウム症は感染した哺乳類の糞便が感染源となり，汚染された水道を通して感染が拡大する．
+      <p>潜伏期間は2～5日で，発症は急性で，おびただしい水様の下痢，腹部けいれんを起こす．症状は一般的に1～2週間続き，その後軽減する．特定の環境下では，2～6カ月間感染力を維持する．
+      <p>クリプトスポリジウムによる汚染の恐れがある場合は指標菌（大腸菌及び嫌気性芽胞菌）の検査を実施する．
+      <p>予防対策としては，クリプトスポリジウムを除去できる急速ろ過法、緩速ろ過法又は膜ろ過法等の設備の設置，もしくは，クリプトスポリジウムによって汚染される恐れのない水源へ変更をする．       
+
+      <p>&emsp;</p>
+      <p>&emsp;</p>
+    </div>
+
+    <div id="buttons">
+      <button type="button" class="btn-outline" onclick="location.href='2020-45.html'">次問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='2020-43.html'">前問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='../../index.html'">ホームへ</button>
+      <a href="../../sakuin.html" target="_blank">
+      <button type="button" class="btn-outline">索　引</button>
+      </a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script>
+    $(function() {
+      // 1. タブを初期化
+      $("#tabs").tabs();
+
+      // 2. URLにテキストフラグメントが含まれている場合，タブ2を強制的に開く
+      if (window.location.hash.indexOf('tab2') !== -1) {
+        // タブ2（0から数えて2番目なので「1」を指定）を選択状態にする
+        $("#tabs").tabs("option", "active", 1);
+      }
+    });
+  </script>
+
+</body>
+</html>

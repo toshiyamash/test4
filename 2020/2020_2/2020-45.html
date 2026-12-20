@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="../../style.css">
+
+    <script>
+    window.MathJax = {
+        chtml: {
+        scale: 0.9 /* 全体の数式を1.1倍（110%）にする */
+        }
+    };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <title>2020-45</title>
+
+</head>
+
+<body>
+  <div id="tabs">
+    <ul id="tabss">
+      <li><a href="#tab1">問題</a></li>
+      <li><a href="#tab2">解答</a></li>
+    </ul>
+
+    <div id="tab1">
+      <p>2020年</p>
+      <p><span class="bold">問題45</span>&emsp;消毒薬に関する次の記述のうち，<span class="bold">最も不適当な</span>ものはどれか．
+      <p><span class="bold">（1）</span>クレゾールは，食器の消毒には不適である．
+      <p><span class="bold">（2）</span>逆性石けんは，緑膿菌や結核菌に対する殺菌力は弱い．
+      <p><span class="bold">（3）</span>ホルマリンは，全ての微生物に有効である．
+      <p><span class="bold">（4）</span>消毒用エタノールは，一部のウイルスには無効である．
+      <p><span class="bold">（5）</span>次亜塩素酸ナトリウムは，芽胞にも有効である．
+    </div>
+
+    <div id="tab2">
+      <p>2020年</p>
+      <p class="bold">問題45&emsp;正解（5）&emsp;頻出度AAA</span></p>
+      <p>次亜塩素酸ナトリウムは<ruby>芽胞<rt>がほう</rt></ruby>には効果がないとされる（<span class="bold">2020-45-1表</span>参照）．
+      <p>芽胞とは一部の細菌が形づくる，極めて耐久性の高い細胞構造．生存に不適な環境になると芽胞を作って生き延びる．
+      <p class="cap">2020-45-1表&emsp;主な消毒薬の特長
+      <table>
+          <tr>
+              <td class="textcenter">薬品名</td>
+              <td class="textcenter">用途</td>
+              <td class="textcenter">効果</td>
+              <td class="textcenter">備考</td>
+          </tr>
+          <tr>
+              <td>クレゾール（3％）</td>
+              <td>ほとんどの物件<br>
+                  飲食物食器には不適</td>
+              <td>芽胞，ウイルスには無効</td>
+              <td>手の消毒には1～2％消毒液</td>
+          </tr>
+          <tr>
+              <td>次亜塩素酸ナトリウム</td>
+              <td>井戸，水槽，汚水，し尿，その他廃棄物等</td>
+              <td>細菌，ウイルスに有効だが芽胞には無効</td>
+              <td>有機物が多いと効力は減退</td>
+          </tr>
+          <tr>
+              <td>ホルマリン<br>
+                  （35～38%ホルムアルデヒド水溶液）</td>
+              <td>衣服，寝具，ガラス器，竹・木・革製品</td>
+              <td>全ての微生物に有効</td>
+              <td>皮膚・粘膜を強く刺敵するので，手指の消毒には不適</td>
+          </tr>
+          <tr>
+              <td>逆性石鹸<br>
+                  （塩化ベンザルコニウムなどの陽イオン界面活性剤）
+              </td>
+              <td>手指，ガラス器，金属器具</td>
+              <td>芽胞には無効．真菌や緑膿菌・結核菌や一部ウイルスへの殺菌力は弱い</td>
+              <td>有機物が多い場合は不適</td>
+          </tr>
+          <tr>
+              <td>消毒用エタノール</td>
+              <td>手指，皮膚，医療器</td>
+              <td>芽胞及び一部のウイルスに効果がない</td>
+              <td>ホルマリンの存在は殺菌力を減少させる．<br>
+                  70％が至適濃度</td>
+          </tr>            
+      </table>       
+
+      <p>&emsp;</p>
+      <p>&emsp;</p>
+    </div>
+
+    <div id="buttons">
+      <button type="button" class="btn-outline" onclick="location.href='../2020_3/2020-46.html'">次問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='2020-44.html'">前問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='../../index.html'">ホームへ</button>
+      <a href="../../sakuin.html" target="_blank">
+      <button type="button" class="btn-outline">索　引</button>
+      </a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script>
+    $(function() {
+      // 1. タブを初期化
+      $("#tabs").tabs();
+
+      // 2. URLにテキストフラグメントが含まれている場合，タブ2を強制的に開く
+      if (window.location.hash.indexOf('tab2') !== -1) {
+        // タブ2（0から数えて2番目なので「1」を指定）を選択状態にする
+        $("#tabs").tabs("option", "active", 1);
+      }
+    });
+  </script>
+
+</body>
+</html>

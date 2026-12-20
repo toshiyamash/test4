@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="../../style.css">
+
+    <script>
+    window.MathJax = {
+        chtml: {
+        scale: 0.9 /* 全体の数式を1.1倍（110%）にする */
+        }
+    };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <title>2020-39</title>
+
+</head>
+
+<body>
+  <div id="tabs">
+    <ul id="tabss">
+      <li><a href="#tab1">問題</a></li>
+      <li><a href="#tab2">解答</a></li>
+    </ul>
+
+    <div id="tab1">
+      <p>2020年</p>
+      <p><span class="bold">問題39</span>&emsp;放射線障害防止対策に関する次の組合せのうち，<span class="bold">最も不適当な</span>ものはどれか．
+      <p><span class="bold">（1）</span>体内被<ruby>曝<rt>ばく</rt></ruby>の防護<span class="connectLine">　　　　</span>被曝時間の短縮
+      <p><span class="bold">（2）</span>個人被曝線量管理<span class="connectLine">　　　</span>フィルムバッジの使用
+      <p><span class="bold">（3）</span>体外被曝の防護<span class="connectLine">　　　　</span>遮蔽
+      <p><span class="bold">（4）</span>環境管理<span class="connectLine">　　　　　　　</span>環境モニタリング
+      <p><span class="bold">（5）</span>個人健康管理<span class="connectLine">　　　　　</span>健康診断
+    </div>
+
+    <div id="tab2">
+      <p>2020年</p>
+      <p class="bold">問題39&emsp;正解（1）&emsp;頻出度AA</span></p>
+      <p>被曝時間の短縮は「体外被曝」に対する防護の3原則の一つである（あとは，距離を離す，遮蔽する）．
+      <p>「体内被曝」の防護は，体内被爆をしないように，放射性物質の封じ込め，汚染対策の実施である．
+      <p>生体内に取り込まれた放射性物質が2分の1量になるまでの時間を生物学的半減期という．
+      <p><span class="bold">-(2) </span>個人管理では，電子式線量計，フィルムバッジ，ガラスバッジ，クイクセルバッジ等を着用して年間線量限度以下であることを監視する．
+      <p><span class="bold">-(4) </span>環境管理では，管理区域を設定して出入り管理を実施し，環境モニタリングによって定期的に，放射線が管理レベル以下であることを監視する．
+      <p><span class="bold">-(5)</span>放射線業務に常時従事し，管理区域に立ち入る労働者には，放射性同位元素等の規制に関する法律により電離放射線健康診断の実施が義務付けられている．
+
+      <p>&emsp;</p>
+      <p>&emsp;</p>
+    </div>
+
+    <div id="buttons">
+      <button type="button" class="btn-outline" onclick="location.href='2020-40.html'">次問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='2020-38.html'">前問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='../../index.html'">ホームへ</button>
+      <a href="../../sakuin.html" target="_blank">
+      <button type="button" class="btn-outline">索　引</button>
+      </a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script>
+    $(function() {
+      // 1. タブを初期化
+      $("#tabs").tabs();
+
+      // 2. URLにテキストフラグメントが含まれている場合，タブ2を強制的に開く
+      if (window.location.hash.indexOf('tab2') !== -1) {
+        // タブ2（0から数えて2番目なので「1」を指定）を選択状態にする
+        $("#tabs").tabs("option", "active", 1);
+      }
+    });
+  </script>
+
+</body>
+</html>
