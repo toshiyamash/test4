@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="../../style.css">
+
+    <script>
+    window.MathJax = {
+        chtml: {
+        scale: 0.9 /* 全体の数式を1.1倍（110%）にする */
+        }
+    };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <title>2020-48</title>
+
+</head>
+
+<body>
+  <div id="tabs">
+    <ul id="tabss">
+      <li><a href="#tab1">問題</a></li>
+      <li><a href="#tab2">解答</a></li>
+    </ul>
+
+    <div id="tab1">
+      <p>2020年</p>
+      <p><span class="bold">問題48</span>&emsp;熱移動の関連用語とその影響要因との組合せとして，<span class="bold">最も不適当な</span>ものは次のうちどれか．</span></p>
+      <p><span class="bold">（1）</span>放射熱伝達率<span class="connectLine">　　　　</span>材料の色
+      <p><span class="bold">（2）</span>対流熱伝達率<span class="connectLine">　　　　</span>境界層外部風速
+      <p><span class="bold">（3）</span>中空層の熱抵抗<span class="connectLine">　　　</span>熱流の方向
+      <p><span class="bold">（4）</span>熱伝導率<span class="connectLine">　　　　　　</span>材料の密度
+      <p><span class="bold">（5）</span>熱貫流抵抗<span class="connectLine">　　　　　</span>固体壁の厚さ
+    </div>
+
+    <div id="tab2">
+      <p>2020年</p>
+      <p class="bold">問題48&emsp;正解（1）&emsp;頻出度AAA</span></p>
+      <p>長波長放射（赤外線）が対象となる放射熱伝達率には，熱を放射する材料の色は関係ない（材料の色が関係するのは日射吸収率である．白っぽい材料は太陽光の主要成分である可視光（短波長放射）を反射してしまうからである）．<span class="bold">2020-48-1表</span>参照．
+      <p class="cap">2020-48-1表&emsp;長波長放射率と日射吸収率
+      <table>
+          <tr>
+              <td class="textcenter">建材の例</td>
+              <td class="textcenter" width="30%">長波長放射率</td>
+              <td class="textcenter" width="30%">日射吸収率</td>
+          </tr>
+          <tr>
+              <td>白色プラスター</td>
+              <td class="textcenter">0.9</td>
+              <td class="textcenter">0.1</td>
+          </tr>
+          <tr>
+              <td>白色ペイント</td>
+              <td class="textcenter">0.9</td>
+              <td class="textcenter">0.2</td>
+          </tr>
+          <tr>
+              <td>アスファルト</td>
+              <td class="textcenter">0.9</td>
+              <td class="textcenter">0.9</td>
+          </tr>
+          <tr>
+              <td>黒色ペイント</td>
+              <td class="textcenter">0.9</td>
+              <td class="textcenter">0.9</td>
+          </tr>
+          <tr>
+              <td>光ったアルミ箔</td>
+              <td class="textcenter">0.1未満</td>
+              <td class="textcenter">0.1</td>
+          </tr>
+          <tr>
+              <td>新しい亜鉛鉄板</td>
+              <td class="textcenter">0.2</td>
+              <td class="textcenter">0.7</td>
+          </tr>
+          <tr>
+              <td>酸化した亜鉛鉄板</td>
+              <td class="textcenter">0.3</td>
+              <td class="textcenter">0.8</td>
+          </tr>
+          <tr>
+              <td>松板</td>
+              <td class="textcenter">0.6</td>
+              <td class="textcenter">0.9</td>
+          </tr>
+      </table>
+      <p>絶対温度&nbsp;\( T\)［K］の物体表面から射出される単位面積当たりの放射熱流&nbsp;\( q \)［W/m<sup>2</sup>］は次式の通り\( T\)［K］の4乗に比例する（シュテファン・ボルツマンの法則）．\( \sigma \)（シグマ）はシュテファン・ボルツマン定数という定数である．
+          \[ q=\epsilon \sigma T^4 \]           
+      <p>\( \epsilon \)（イプシロン）は放射率と呼ばれ物体表面の特性値であり，完全黒体という理想的な仮想物体で1.0，通常の物体では0.1～0.9の値をとる．
+      <p>2つの壁&nbsp;j（放射率＝\(\epsilon_j\)，表面絶対温度\(T_j\)）とk（放射率＝\(\epsilon_k\)，表面絶対温度\(T_k\)）の間の放射による熱流量はそれぞれの放射量と吸収量の差分となって，次式で表される．
+        \[ q=\epsilon_j \epsilon_k \sigma (T_j^4-T_k^4) \]  
+      <p>熱放射の近似的な取扱いでは，絶対温度の代わりに摂氏温度を用い，上式を簡略化した次の放射熱伝達式が用いられる．
+          \[ q=\alpha_r(\theta_r-\theta_a) \]           
+      <div class="leftcenter">
+        ただし，<br>
+        \(\alpha_r\)：放射熱伝達率［W/(m<sup>2</sup>･K)］，<br>
+        \(\theta_r\)：壁表面温度［℃］，<br>
+        \(\theta_a\)：空気温度［℃］．
+      </div>        
+      <br>室内の放射率が0.9程度で，常温とすれば&nbsp;\( \alpha_r \)=4.5W/(m<sup>2</sup>･K)程度となる．
+      <p><span class="bold">-(2)</span>壁表面とそれに接する空気間の対流による伝達熱流&nbsp;\(q_c\)［W/m<sup>2</sup>］は壁と空気の温度差に比例し，その比例係数を「対流熱伝達率」という．すなわち，
+          \[q_c=\alpha_c(\theta_s-\theta_a)\]  
+      <div class="leftcenter">
+        ただし，<br>
+        \(\alpha_c\)：対流熱伝達率［W/(m<sup>2</sup>･K)］，<br>
+        \(\theta_s\)：壁表面温度［℃］，<br>
+        \(\theta_a\)：空気温度［℃］．
+      </div>        
+      <p>自然対流において，壁付近では抵抗によって空気の動きが制限され，その空気が一種の保温材のような働きをするために熱の移動が妨げられる．これを境界層という（<span class="bold">2020-48-1図</span>）．
+      <p class="cap">2020-48-1図&emsp;境界層の温度勾配
+      <div class="container">
+          <img src="../../images/image_3/境界層の温度勾配.svg" alt="境界層の温度勾配">
+      </div>
+      <br>一般に気流の影響が大きい屋外側では境界層ができにくく，屋外側の対流熱伝達率は大きくなる．又送風機などによる強制対流でも境界層ができにくく，自然対流に比べ対流熱伝達率の値は大きくなる．
+      <p><span class="bold">-(3)</span>二重ガラスや壁内の空気層などの中空層の熱抵抗&nbsp;\( r_B \)&nbsp;[m<sup>2</sup>･K/W]は，熱の伝導・放射・対流が絡んで，中空層の厚さ，密閉度，熱流の方向の影響を受ける．一定の厚さまで熱抵抗は増加するがそれ以上ではほぼ一定となる．住宅建築の業界団体では，空気層の熱流方向の厚さ\( d \)が1cm未満の場合は&nbsp;\( r_B \)&nbsp;＝0.09×\( d \)，\( d \)が1cm以上の場合は一定値&nbsp;\( r_B \)&nbsp;＝0.09を用いて計算するとしている．
+      <p><span class="bold">-(4) </span>密度が大きい材料ほど，一般に熱伝導率は大きくなる（<span class="bold">2020-48-1表</span>参照）．                
+      <table>
+          <caption class="bold">2020-48-1表&emsp;主な建材などの熱伝導率</span></caption>
+          <tr>
+              <td class="textcenter">材料</td>
+              <td class="textcenter">熱伝導率［W/(m･K)］</td>
+              <td class="textcenter">密度［kg/m<sup>3</sup>］</td>
+          </tr>
+          <tr>
+              <td>鋼材</td>
+              <td class="textcenter">45</td>
+              <td class="textcenter">7,860</td>
+          </tr>
+          <tr>
+              <td>アルミニウム</td>
+              <td class="textcenter">210</td>
+              <td class="textcenter">2,700</td>
+          </tr>
+          <tr>
+              <td>板ガラス</td>
+              <td class="textcenter">0.78</td>
+              <td class="textcenter">2,540</td>
+          </tr>
+          <tr>
+              <td>タイル</td>
+              <td class="textcenter">1.3</td>
+              <td class="textcenter">2,400</td>
+          </tr>
+          <tr>
+              <td>コンクリート</td>
+              <td class="textcenter">1.3</td>
+              <td class="textcenter">2,400</td>
+          </tr>
+          <tr>
+              <td>石こう板</td>
+              <td class="textcenter">0.14</td>
+              <td class="textcenter">710～1,110</td>
+          </tr>
+          <tr>
+              <td>パーティクルボード</td>
+              <td class="textcenter">0.15</td>
+              <td class="textcenter">400～700</td>
+          </tr>
+          <tr>
+              <td>木材</td>
+              <td class="textcenter">0.15</td>
+              <td class="textcenter">550</td>
+          </tr>
+          <tr>
+              <td>硬質ウレタンフォーム</td>
+              <td class="textcenter">0.027</td>
+              <td class="textcenter">25～50</td>
+          </tr>
+          <tr>
+              <td>ガラス繊維</td>
+              <td class="textcenter">0.04～0.05</td>
+              <td class="textcenter">20～50</td>
+          </tr>
+          <tr>
+              <td>空気</td>
+              <td class="textcenter">0.022</td>
+              <td class="textcenter">1.3</td>
+          </tr>
+          <tr>
+              <td>水</td>
+              <td class="textcenter">0.6</td>
+              <td class="textcenter">1</td>
+          </tr>            
+      </table>
+      <p>熱とはつまるところ，物質を構成する原子・分子さらには電子の振動に還元されるので，それらが多い，別の言葉で言えば原子・分子間の距離が近い，すなわち密度の高い物質ほど熱を伝えやすく，同じ理由で水分を多く含むほど熱伝導率は大きくなる．
+      <p>金属にあっては，密度よりも金属内を自由に動き回る電子（自由電子）の数が熱伝導率に大きく寄与するので，電気伝導率の大きい（=電気抵抗の小さい）金属は熱伝導率も大きい．
+      <p>物質の温度が高くなると原子・分子・電子の振動の振幅が大きくなる．一般の物質では熱伝導率は大きくなるが，金属では原子核の振動が自由電子の動きを邪魔するようになって熱伝導率，電気伝導率とも小さくなる．
+      <p>熱伝導率は，物体の形や大きさにはよらない，物質固有の熱の伝わりやすさを表す物性値である．
+      <p>固体内は伝導によって熱は伝わり，固体内を流れる熱流\( q \)［W/m<sup>2</sup>］は，次式の通り局所的な温度勾配&nbsp;\( \displaystyle \frac{d \theta}{dx} \)&nbsp;[℃/m]に熱伝導率\( \lambda \)［W/(m･K)］を乗じて求められる．負号（－）は，温度が低下する向きに熱が流れることを示している．
+        \[ q=-\lambda \frac{d \theta}{dx} \]           
+      <p>壁（厚さ\( \delta \)［m］）が均質で定常状態のとき，壁内部の温度勾配は直線となり，その場合の熱流\( q \)は次式で表される．
+        \[q=- \lambda \frac{\theta_1 - \theta_2}{\delta}\]
+      <div class="leftcenter">
+          ただし，<br>
+          \(\theta_{1}\)，\(\theta_{1}\)：壁内外の温度［℃］． 
+      </div>
+      <p>温度勾配は，熱伝導率が小さい，断熱材のような個体では大きくなる（<span class="bold">2020-48-2図</span>参照）．
+      <p class="cap">2020-48-2図&emsp;熱伝導率と温度勾配
+      <div class="textcenter">
+          <img src="../../images/image_3/熱伝導率と温度勾配.svg" alt="熱伝導率と温度勾配">
+      </div>
+      <p><span class="bold">-(5)</span>一般的に熱貫流抵抗\(R\)は次式で求めることができる（<span class="bold">2020-48-3図</span>参照）．
+      <div class="cap">2020-48-3図&emsp;貫流熱流と熱抵抗</span></div>
+      <div class="container">
+          <img src="../../images/image_3/貫流熱流と熱抵抗.svg" alt="">
+      </div>
+          \[R=\frac{1}{\alpha_i}+\frac{\delta_A}{\lambda_A}+r_b+\frac{\delta_C}{\lambda_C}+\frac{1}{\alpha_o} \ \cdots \cdots {\rm 式（1）}\]
+      <div class="leftcenter">
+          ただし，<br>
+          \(\alpha_i\)：室内側熱伝達率，<br>
+          \(\delta_A\)：壁材料Aの厚さ，<br>
+          \(\lambda_A\) ：壁材料Aの熱伝導率，<br>
+          \(r_B\)：中空層の熱抵抗，<br>
+          \(\delta_C\)：壁材料Cの厚さ，<br>
+          \(\lambda_C\) ：壁材料Cの熱伝導率，<br>
+          \(\alpha_o\)：屋外側熱伝達率．
+      </div>
+      <p>壁が均一な，例えば熱伝導率1.3［W/(m･K)］のコンクリートでできた厚さd［m］の固体壁であれば，式(1)は次のようになる．
+          \[R=\frac{1}{\alpha_i}+\frac{d}{1.3}+\frac{1}{\alpha_o} \]
+      <p>熱貫流抵抗\(R\)の逆数，\(\displaystyle K=\frac{1}{R}\)を熱貫流率</span>［W/(m<sup>2</sup>･K)］という．
+
+      <p>&emsp;</p>
+      <p>&emsp;</p>
+    </div>
+
+    <div id="buttons">
+      <button type="button" class="btn-outline" onclick="location.href='2020-49.html'">次問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='2020-47.html'">前問へ</button>
+      <button type="button" class="btn-outline" onclick="location.href='../../index.html'">ホームへ</button>
+      <a href="../../sakuin.html" target="_blank">
+      <button type="button" class="btn-outline">索　引</button>
+      </a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script>
+    $(function() {
+      // 1. タブを初期化
+      $("#tabs").tabs();
+
+      // 2. URLにテキストフラグメントが含まれている場合，タブ2を強制的に開く
+      if (window.location.hash.indexOf('tab2') !== -1) {
+        // タブ2（0から数えて2番目なので「1」を指定）を選択状態にする
+        $("#tabs").tabs("option", "active", 1);
+      }
+    });
+  </script>
+
+</body>
+</html>
